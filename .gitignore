@@ -1,0 +1,5 @@
+# complete diagnostic outputs: shipped in the release archive, not in Git
+/diagnostic/raw/
+/dist/
+target/
+__pycache__/

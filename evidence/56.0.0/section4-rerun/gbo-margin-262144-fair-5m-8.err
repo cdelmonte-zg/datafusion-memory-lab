@@ -1,0 +1,30 @@
+Not enough memory to continue external sort. Consider increasing the memory limit config: 'datafusion.runtime.memory_limit', or decreasing the config: 'datafusion.execution.sort_spill_reservation_bytes'.
+caused by
+Resources exhausted: Additional allocation failed for ExternalSorterMerge[1] with top memory consumers (across reservations) as:
+  FinalHashAggregateStream[0]#21(can spill: true) consumed 328.2 KB, peak 328.4 KB,
+  FinalHashAggregateStream[4]#37(can spill: true) consumed 280.2 KB, peak 328.4 KB,
+  FinalHashAggregateStream[6]#53(can spill: true) consumed 280.2 KB, peak 328.4 KB,
+  FinalHashAggregateStream[7]#57(can spill: true) consumed 280.2 KB, peak 328.4 KB,
+  FinalHashAggregateStream[3]#33(can spill: true) consumed 280.2 KB, peak 328.4 KB,
+  FinalHashAggregateStream[2]#29(can spill: true) consumed 280.2 KB, peak 328.4 KB,
+  FinalHashAggregateStream[5]#42(can spill: true) consumed 280.2 KB, peak 328.4 KB,
+  ExternalSorterMerge[7]#59(can spill: false) consumed 256.0 KB, peak 256.0 KB,
+  ExternalSorterMerge[4]#39(can spill: false) consumed 256.0 KB, peak 256.0 KB,
+  ExternalSorterMerge[3]#35(can spill: false) consumed 256.0 KB, peak 256.0 KB,
+  ExternalSorterMerge[5]#47(can spill: false) consumed 256.0 KB, peak 256.0 KB,
+  ExternalSorterMerge[2]#31(can spill: false) consumed 256.0 KB, peak 256.0 KB,
+  ExternalSorterMerge[6]#55(can spill: false) consumed 256.0 KB, peak 256.0 KB,
+  ExternalSorterMerge[0]#23(can spill: false) consumed 256.0 KB, peak 256.0 KB,
+  ExternalSorter[3]#34(can spill: true) consumed 240.0 KB, peak 240.0 KB,
+  ExternalSorter[5]#45(can spill: true) consumed 240.0 KB, peak 240.0 KB,
+  ExternalSorter[6]#54(can spill: true) consumed 160.0 KB, peak 240.0 KB,
+  FinalHashAggregateStream[1]#25(can spill: true) consumed 138.2 KB, peak 270.4 KB,
+  ExternalSorter[7]#58(can spill: true) consumed 80.0 KB, peak 240.0 KB,
+  ExternalSorter[4]#38(can spill: true) consumed 80.0 KB, peak 240.0 KB,
+  ExternalSorter[2]#30(can spill: true) consumed 80.0 KB, peak 240.0 KB,
+  ExternalSorter[0]#22(can spill: true) consumed 80.0 KB, peak 240.0 KB,
+  ExternalSorterMerge[1]#27(can spill: false) consumed 0.0 B, peak 256.0 KB,
+  ExternalSorter[1]#26(can spill: true) consumed 0.0 B, peak 240.0 KB,
+  SortPreservingMergeExec[0]#12(can spill: false) consumed 0.0 B, peak 0.0 B,
+  DataFusion-Cli#11(can spill: false) consumed 0.0 B, peak 0.0 B.
+Error: Failed to allocate additional 256.0 KB for ExternalSorterMerge[1] with 0.0 B already allocated for this reservation - 220.4 KB remain available for the total memory pool: fair(pool_size: 5.0 MB)

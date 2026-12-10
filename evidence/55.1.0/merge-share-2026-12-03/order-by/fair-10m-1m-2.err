@@ -1,0 +1,19 @@
+Not enough memory to continue external sort. Consider increasing the memory limit config: 'datafusion.runtime.memory_limit', or decreasing the config: 'datafusion.execution.sort_spill_reservation_bytes'.
+caused by
+Resources exhausted: Additional allocation failed for ExternalSorterMerge[6] with top memory consumers (across reservations) as:
+  ExternalSorterMerge[0]#14(can spill: false) consumed 3.0 MB, peak 3.0 MB,
+  ExternalSorterMerge[3]#20(can spill: false) consumed 3.0 MB, peak 3.0 MB,
+  ExternalSorterMerge[1]#16(can spill: false) consumed 1536.0 KB, peak 1536.0 KB,
+  ExternalSorter[2]#17(can spill: true) consumed 768.0 KB, peak 1024.0 KB,
+  ExternalSorter[5]#23(can spill: true) consumed 512.0 KB, peak 1024.0 KB,
+  ExternalSorter[7]#27(can spill: true) consumed 512.0 KB, peak 1024.0 KB,
+  ExternalSorterMerge[4]#22(can spill: false) consumed 0.0 B, peak 1344.8 KB,
+  DataFusion-Cli#11(can spill: false) consumed 0.0 B, peak 0.0 B,
+  ExternalSorterMerge[7]#28(can spill: false) consumed 0.0 B, peak 1344.8 KB,
+  ExternalSorterMerge[5]#24(can spill: false) consumed 0.0 B, peak 1344.8 KB,
+  ExternalSorterMerge[2]#18(can spill: false) consumed 0.0 B, peak 1344.8 KB,
+  SortPreservingMergeExec[0]#12(can spill: false) consumed 0.0 B, peak 0.0 B,
+  ExternalSorter[6]#25(can spill: true) consumed 0.0 B, peak 1024.0 KB,
+  ExternalSorterMerge[6]#26(can spill: false) consumed 0.0 B, peak 1344.8 KB,
+  ExternalSorter[4]#21(can spill: true) consumed 0.0 B, peak 1024.0 KB.
+Error: Failed to allocate additional 1024.0 KB for ExternalSorterMerge[6] with 0.0 B already allocated for this reservation - 768.0 KB remain available for the total memory pool: fair(pool_size: 10.0 MB)

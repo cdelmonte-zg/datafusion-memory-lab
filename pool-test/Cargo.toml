@@ -1,0 +1,14 @@
+# Deterministic checks of FairSpillPool through its public API, against the datafusion-execution 56.0.0 crate
+# (the release built from tag 56.0.0, commit 7e7ae72a820e2bf87da1205b96639fba334ed2f7).
+# The saved output, result-56.0.0.txt, is the standard output of:
+#   cargo test --locked --test fair_pool -- --nocapture --test-threads=1
+[package]
+name = "pool-test"
+version = "0.0.0"
+edition = "2024"
+publish = false
+
+[dependencies]
+datafusion-execution = "=56.0.0"
+
+[workspace]

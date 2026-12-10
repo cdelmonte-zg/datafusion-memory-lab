@@ -1,0 +1,6 @@
+binary: /work/df-stock/target/release/datafusion-cli
+commit: 7e7ae72a820e2bf87da1205b96639fba334ed2f7
+tree status: 0 changed files
+rustc 1.99.1 (58cf8f9c3 2026-10-13)
+cargo 1.99.1 (5f94df478 2026-08-27)
+datafusion-cli 56.0.0

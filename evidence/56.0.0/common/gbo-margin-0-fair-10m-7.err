@@ -1,0 +1,20 @@
+Resources exhausted: Additional allocation failed for ExternalSorterMerge[0] with top memory consumers (across reservations) as:
+  ExternalSorterMerge[1]#27(can spill: false) consumed 5.5 MB, peak 5.5 MB,
+  FinalHashAggregateStream[4]#45(can spill: true) consumed 656.2 KB, peak 656.4 KB,
+  FinalHashAggregateStream[6]#53(can spill: true) consumed 560.2 KB, peak 656.4 KB,
+  FinalHashAggregateStream[5]#49(can spill: true) consumed 560.2 KB, peak 656.4 KB,
+  ExternalSorterMerge[3]#35(can spill: false) consumed 512.0 KB, peak 512.0 KB,
+  ExternalSorter[5]#50(can spill: true) consumed 480.0 KB, peak 608.0 KB,
+  FinalHashAggregateStream[7]#57(can spill: true) consumed 424.2 KB, peak 520.4 KB,
+  ExternalSorterMerge[2]#31(can spill: false) consumed 384.0 KB, peak 384.0 KB,
+  ExternalSorter[4]#46(can spill: true) consumed 320.0 KB, peak 608.0 KB,
+  ExternalSorter[6]#54(can spill: true) consumed 320.0 KB, peak 608.0 KB,
+  ExternalSorter[7]#58(can spill: true) consumed 160.0 KB, peak 608.0 KB,
+  ExternalSorterMerge[7]#59(can spill: false) consumed 0.0 B, peak 0.0 B,
+  ExternalSorterMerge[5]#51(can spill: false) consumed 0.0 B, peak 0.0 B,
+  ExternalSorterMerge[4]#47(can spill: false) consumed 0.0 B, peak 0.0 B,
+  SortPreservingMergeExec[0]#12(can spill: false) consumed 0.0 B, peak 0.0 B,
+  ExternalSorterMerge[6]#55(can spill: false) consumed 0.0 B, peak 0.0 B,
+  DataFusion-Cli#11(can spill: false) consumed 0.0 B, peak 0.0 B,
+  ExternalSorterMerge[0]#23(can spill: false) consumed 0.0 B, peak 256.0 KB.
+Error: Failed to allocate additional 256.0 KB for ExternalSorterMerge[0] with 0.0 B already allocated for this reservation - 231.2 KB remain available for the total memory pool: fair(pool_size: 10.0 MB)

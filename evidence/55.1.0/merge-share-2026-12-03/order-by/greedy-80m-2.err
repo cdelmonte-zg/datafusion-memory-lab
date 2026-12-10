@@ -1,0 +1,9 @@
+Resources exhausted: Additional allocation failed for SortPreservingMergeExec[0] with top memory consumers (across reservations) as:
+  ExternalSorterMerge[1]#15(can spill: false) consumed 10.2 MB, peak 10.2 MB,
+  ExternalSorterMerge[0]#13(can spill: false) consumed 10.2 MB, peak 10.2 MB,
+  ExternalSorterMerge[3]#19(can spill: false) consumed 10.2 MB, peak 10.2 MB,
+  ExternalSorterMerge[2]#17(can spill: false) consumed 10.2 MB, peak 10.2 MB,
+  ExternalSorterMerge[7]#27(can spill: false) consumed 9.8 MB, peak 10.0 MB,
+  SortPreservingMergeExec[0]#11(can spill: false) consumed 1344.8 KB, peak 1344.8 KB,
+  DataFusion-Cli#10(can spill: false) consumed 0.0 B, peak 0.0 B.
+Error: Failed to allocate additional 208.1 KB for SortPreservingMergeExec[0] with 0.0 B already allocated for this reservation - 201.7 KB remain available for the total memory pool: greedy(used: 79.8 MB, pool_size: 80.0 MB)

@@ -1,0 +1,16 @@
+Resources exhausted: Additional allocation failed for FinalHashAggregateStream[5] with top memory consumers (across reservations) as:
+  ExternalSorterMerge[4]#39(can spill: false) consumed 2.8 MB, peak 3.0 MB,
+  ExternalSorterMerge[1]#26(can spill: false) consumed 2.3 MB, peak 2.3 MB,
+  ExternalSorterMerge[0]#23(can spill: false) consumed 2.0 MB, peak 2.5 MB,
+  ExternalSorterMerge[6]#49(can spill: false) consumed 1536.0 KB, peak 1536.0 KB,
+  ExternalSorterMerge[2]#29(can spill: false) consumed 768.0 KB, peak 768.0 KB,
+  ExternalSorter[5]#45(can spill: true) consumed 640.0 KB, peak 640.0 KB,
+  FinalHashAggregateStream[3]#30(can spill: true) consumed 614.4 KB, peak 990.8 KB,
+  FinalHashAggregateStream[5]#44(can spill: true) consumed 604.9 KB, peak 987.3 KB,
+  ExternalSorterMerge[7]#52(can spill: false) consumed 512.0 KB, peak 1024.0 KB,
+  ExternalSorter[3]#31(can spill: true) consumed 320.0 KB, peak 640.0 KB,
+  SortPreservingMergeExec[0]#12(can spill: false) consumed 0.0 B, peak 0.0 B,
+  ExternalSorterMerge[3]#32(can spill: false) consumed 0.0 B, peak 0.0 B,
+  DataFusion-Cli#11(can spill: false) consumed 0.0 B, peak 0.0 B,
+  ExternalSorterMerge[5]#46(can spill: false) consumed 0.0 B, peak 0.0 B.
+Error: Failed to allocate additional 611.2 KB for FinalHashAggregateStream[5] with 92.9 KB already allocated for this reservation - 571.4 KB remain available for the total memory pool: fair(pool_size: 12.0 MB)

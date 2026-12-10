@@ -1,0 +1,12 @@
+Resources exhausted: Additional allocation failed for FinalHashAggregateStream[0] with top memory consumers (across reservations) as:
+  FinalHashAggregateStream[0]#26(can spill: true) consumed 5.4 KB, peak 5.4 KB,
+  FinalHashAggregateStream[7]#23(can spill: true) consumed 104.0 B, peak 5.4 KB,
+  FinalHashAggregateStream[6]#16(can spill: true) consumed 104.0 B, peak 5.4 KB,
+  FinalHashAggregateStream[1]#12(can spill: true) consumed 104.0 B, peak 5.4 KB,
+  FinalHashAggregateStream[3]#13(can spill: true) consumed 104.0 B, peak 5.4 KB,
+  FinalHashAggregateStream[5]#19(can spill: true) consumed 104.0 B, peak 5.4 KB,
+  FinalHashAggregateStream[2]#15(can spill: true) consumed 104.0 B, peak 5.4 KB,
+  FinalHashAggregateStream[4]#14(can spill: true) consumed 104.0 B, peak 5.4 KB,
+  RepartitionExec[7]#34(can spill: true) consumed 0.0 B, peak 0.0 B,
+  DataFusion-Cli#10(can spill: false) consumed 0.0 B, peak 0.0 B.
+Error: Failed to allocate additional 256.0 KB for FinalHashAggregateStream[0] with 0.0 B already allocated for this reservation - 227.6 KB remain available for the total memory pool: fair(pool_size: 2.0 MB)

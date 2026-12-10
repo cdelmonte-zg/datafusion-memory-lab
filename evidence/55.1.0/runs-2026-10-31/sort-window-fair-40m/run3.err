@@ -1,0 +1,9 @@
+Not enough memory to continue external sort. Consider increasing the memory limit config: 'datafusion.runtime.memory_limit', or decreasing the config: 'datafusion.execution.sort_spill_reservation_bytes'.
+caused by
+Resources exhausted: Additional allocation failed for ExternalSorterMerge[3] with top memory consumers (across reservations) as:
+  ExternalSorterMerge[1]#23(can spill: false) consumed 10.0 MB, peak 10.0 MB,
+  ExternalSorterMerge[2]#25(can spill: false) consumed 10.0 MB, peak 10.0 MB,
+  ExternalSorter[0]#18(can spill: true) consumed 2.5 MB, peak 2.5 MB,
+  ExternalSorter[2]#24(can spill: true) consumed 256.0 KB, peak 256.0 KB,
+  ExternalSorter[6]#32(can spill: true) consumed 0.0 B, peak 0.0 B.
+Error: Failed to allocate additional 10.0 MB for ExternalSorterMerge[3] with 0.0 B already allocated for this reservation - 7.2 MB remain available for the total memory pool: fair(pool_size: 40.0 MB)

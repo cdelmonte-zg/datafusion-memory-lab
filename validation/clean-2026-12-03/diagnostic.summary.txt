@@ -1,0 +1,24 @@
+/work/validation/diagnostic/gbo-margin-0-fair-4m-1.err
+  error: ExternalSorterMerge[2] asks 199.1 KB, share 97.8 KB
+  
+  call stacks: {'physical-plan/src/sorts/builder.rs:284:21 <- physical-plan/src/aggregates/hash_stream.rs:781:54 [read-back stream]': 480}
+/work/validation/diagnostic/gbo-margin-0-fair-4m-2.err
+  error: FinalHashAggregateStream[5] asks 256.0 KB, share 240.9 KB
+  partition 5, consumer id 49: spills during input 31; spill files at read-back 31; read-back table first reservation 5560 B, can spill there: false; requests refused with 0 held (bytes, spillable registrations, bytes that cannot spill, share): [(1048576, 17, 0, 246723), (524288, 17, 0, 246723), (262144, 17, 0, 246723)]
+  call stacks: {'physical-plan/src/sorts/multi_level_merge.rs:741:14 <- physical-plan/src/aggregates/hash_stream.rs:781:54 [read-back stream]': 1}
+/work/validation/diagnostic/gbo-margin-0-fair-4m-3.err
+  error: FinalHashAggregateStream[6] asks 256.0 KB, share 240.9 KB
+  partition 6, consumer id 53: spills during input 31; spill files at read-back 31; read-back table first reservation 5560 B, can spill there: false; requests refused with 0 held (bytes, spillable registrations, bytes that cannot spill, share): [(1048576, 17, 0, 246723), (524288, 17, 0, 246723), (262144, 17, 0, 246723)]
+  call stacks: {'physical-plan/src/sorts/multi_level_merge.rs:741:14 <- physical-plan/src/aggregates/hash_stream.rs:781:54 [read-back stream]': 3}
+/work/validation/diagnostic/gbo-margin-1048576-fair-4m-1.err
+  error: ExternalSorterMerge[7] asks 1024.0 KB, share 109.3 KB
+  
+  call stacks: {'physical-plan/src/sorts/builder.rs:284:21 <- physical-plan/src/aggregates/hash_stream.rs:781:54 [read-back stream]': 475}
+/work/validation/diagnostic/gbo-margin-1048576-fair-4m-2.err
+  error: FinalHashAggregateStream[2] asks 256.0 KB, share 240.9 KB
+  partition 2, consumer id 29: spills during input 31; spill files at read-back 31; read-back table first reservation 5560 B, can spill there: false; requests refused with 0 held (bytes, spillable registrations, bytes that cannot spill, share): [(1048576, 17, 0, 246723), (524288, 17, 0, 246723), (262144, 17, 0, 246723)]
+  call stacks: {'physical-plan/src/sorts/multi_level_merge.rs:741:14 <- physical-plan/src/aggregates/hash_stream.rs:781:54 [read-back stream]': 6}
+/work/validation/diagnostic/gbo-margin-1048576-fair-4m-3.err
+  error: FinalHashAggregateStream[0] asks 256.0 KB, share 227.6 KB
+  partition 0, consumer id 21: spills during input 31; spill files at read-back 31; read-back table first reservation 5560 B, can spill there: false; requests refused with 0 held (bytes, spillable registrations, bytes that cannot spill, share): [(1048576, 18, 0, 233016), (524288, 18, 0, 233016), (262144, 18, 0, 233016)]
+  call stacks: {'physical-plan/src/sorts/multi_level_merge.rs:741:14 <- physical-plan/src/aggregates/hash_stream.rs:781:54 [read-back stream]': 1, 'physical-plan/src/sorts/builder.rs:284:21 <- physical-plan/src/aggregates/hash_stream.rs:781:54 [read-back stream]': 10}

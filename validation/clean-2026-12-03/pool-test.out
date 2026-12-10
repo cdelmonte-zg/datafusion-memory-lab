@@ -1,0 +1,16 @@
+
+running 5 tests
+test idle_registration_lowers_the_share ... Resources exhausted: Failed to allocate additional 60.0 B for a with 0.0 B already allocated for this reservation - 50.0 B remain available for the total memory pool: fair(pool_size: 100.0 B)
+ok
+test siblings_are_checked_separately ... limit 100, one consumer, reserved 200
+ok
+test total_can_exceed_the_limit ... limit 100, reserved 110
+Resources exhausted: Failed to allocate additional 1.0 B for a with 80.0 B already allocated for this reservation - 50.0 B remain available for the total memory pool: fair(pool_size: 100.0 B)
+ok
+test unspillable_memory_lowers_the_share ... Resources exhausted: Failed to allocate additional 40.0 B for a with 0.0 B already allocated for this reservation - 30.0 B remain available for the total memory pool: fair(pool_size: 100.0 B)
+ok
+test unspillable_request_sees_the_whole_pool ... Resources exhausted: Failed to allocate additional 1.0 B for merge with 80.0 B already allocated for this reservation - 0.0 B remain available for the total memory pool: fair(pool_size: 100.0 B)
+ok
+
+test result: ok. 5 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+

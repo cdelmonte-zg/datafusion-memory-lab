@@ -1,0 +1,28 @@
+configuration	run	final aggregate	partial aggregate	consumer refused	remain available	pool at failure	consumers listed
+group-by-greedy-120m	1	spill_count=0, spilled_bytes=0.0 B	partial spill_count=0	-	-	-	0
+group-by-greedy-120m	2	spill_count=0, spilled_bytes=0.0 B	partial spill_count=0	-	-	-	0
+group-by-greedy-120m	3	spill_count=0, spilled_bytes=0.0 B	partial spill_count=0	-	-	-	0
+group-by-fair-120m	1	spill_count=16, spilled_bytes=31.0 MB	partial spill_count=0	-	-	-	0
+group-by-fair-120m	2	spill_count=16, spilled_bytes=31.0 MB	partial spill_count=0	-	-	-	0
+group-by-fair-120m	3	spill_count=16, spilled_bytes=31.0 MB	partial spill_count=0	-	-	-	0
+group-by-fair-80m-p2	1	spill_count=8, spilled_bytes=31.0 MB	partial spill_count=0	-	-	-	0
+group-by-fair-80m-p2	2	spill_count=8, spilled_bytes=31.0 MB	partial spill_count=0	-	-	-	0
+group-by-fair-80m-p2	3	spill_count=8, spilled_bytes=31.0 MB	partial spill_count=0	-	-	-	0
+group-by-fair-80m-p4	1	spill_count=12, spilled_bytes=31.0 MB	partial spill_count=0	-	-	-	0
+group-by-fair-80m-p4	2	spill_count=16, spilled_bytes=31.0 MB	partial spill_count=0	-	-	-	0
+group-by-fair-80m-p4	3	spill_count=16, spilled_bytes=31.0 MB	partial spill_count=0	-	-	-	0
+group-by-fair-80m-p8	1	spill_count=24, spilled_bytes=31.0 MB	partial spill_count=0	-	-	-	0
+group-by-fair-80m-p8	2	spill_count=24, spilled_bytes=31.0 MB	partial spill_count=0	-	-	-	0
+group-by-fair-80m-p8	3	spill_count=24, spilled_bytes=31.0 MB	partial spill_count=0	-	-	-	0
+group-by-fair-80m-p16	1	spill_count=48, spilled_bytes=31.1 MB	partial spill_count=0	-	-	-	0
+group-by-fair-80m-p16	2	spill_count=48, spilled_bytes=31.1 MB	partial spill_count=0	-	-	-	0
+group-by-fair-80m-p16	3	spill_count=48, spilled_bytes=31.1 MB	partial spill_count=0	-	-	-	0
+sort-window-fair-40m	1	-		ExternalSorterMerge[5]	9.8 MB	fair(pool_size: 40.0 MB)	ExternalSorter 3; ExternalSorterMerge 2; 
+sort-window-fair-40m	2	-		ExternalSorterMerge[3]	4.2 MB	fair(pool_size: 40.0 MB)	ExternalSorter 2; ExternalSorterMerge 3; 
+sort-window-fair-40m	3	-		ExternalSorterMerge[3]	5.8 MB	fair(pool_size: 40.0 MB)	ExternalSorter 2; ExternalSorterMerge 3; 
+sort-window-greedy-40m	1	-		ExternalSorterMerge[0]	0.0 B	greedy(used: 40.0 MB, pool_size: 40.0 MB)	ExternalSorter 2; ExternalSorterMerge 3; 
+sort-window-greedy-40m	2	-		ExternalSorterMerge[3]	0.0 B	greedy(used: 40.0 MB, pool_size: 40.0 MB)	ExternalSorter 4; ExternalSorterMerge 1; 
+sort-window-greedy-40m	3	-		ExternalSorterMerge[1]	7.0 MB	greedy(used: 33.0 MB, pool_size: 40.0 MB)	ExternalSorter 3; ExternalSorterMerge 2; 
+consumers-fair-2m	1	-		FinalHashAggregateStream[7]	227.6 KB	fair(pool_size: 2.0 MB)	DataFusion-Cli 1; FinalHashAggregateStream 8; RepartitionExec 1; 
+consumers-fair-2m	2	-		FinalHashAggregateStream[3]	227.6 KB	fair(pool_size: 2.0 MB)	DataFusion-Cli 1; FinalHashAggregateStream 8; RepartitionExec 1; 
+consumers-fair-2m	3	-		DataFusion-Cli	0.0 B	fair(pool_size: 2.0 MB)	DataFusion-Cli 1; FinalHashAggregateStream 8; 

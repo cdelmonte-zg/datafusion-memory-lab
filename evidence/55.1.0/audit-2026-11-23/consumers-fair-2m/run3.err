@@ -1,0 +1,11 @@
+Resources exhausted: Additional allocation failed for DataFusion-Cli with top memory consumers (across reservations) as:
+  FinalHashAggregateStream[6]#34(can spill: true) consumed 398.5 KB, peak 464.1 KB,
+  FinalHashAggregateStream[0]#32(can spill: true) consumed 256.0 KB, peak 256.0 KB,
+  FinalHashAggregateStream[1]#13(can spill: true) consumed 256.0 KB, peak 256.0 KB,
+  FinalHashAggregateStream[4]#29(can spill: true) consumed 256.0 KB, peak 256.0 KB,
+  FinalHashAggregateStream[5]#31(can spill: true) consumed 256.0 KB, peak 256.0 KB,
+  FinalHashAggregateStream[7]#33(can spill: true) consumed 256.0 KB, peak 256.0 KB,
+  FinalHashAggregateStream[2]#14(can spill: true) consumed 256.0 KB, peak 256.0 KB,
+  FinalHashAggregateStream[3]#30(can spill: true) consumed 256.0 KB, peak 256.0 KB,
+  DataFusion-Cli#10(can spill: false) consumed 0.0 B, peak 0.0 B.
+Error: Failed to allocate additional 64.0 KB for DataFusion-Cli with 0.0 B already allocated for this reservation - 0.0 B remain available for the total memory pool: fair(pool_size: 2.0 MB)

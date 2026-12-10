@@ -1,0 +1,3 @@
+run1: refused FinalHashAggregateStream[6], 0.0 B held, share 215.6 KB | before the error: 248 aggregate spill files created, 0 reopened | after: 0 created, 0 reopened
+run2: refused FinalHashAggregateStream[5], 0.0 B held, share 240.9 KB | before the error: 248 aggregate spill files created, 3 reopened | after: 0 created, 0 reopened
+run3: refused FinalHashAggregateStream[2], 0.0 B held, share 240.9 KB | before the error: 248 aggregate spill files created, 0 reopened | after: 0 created, 1 reopened

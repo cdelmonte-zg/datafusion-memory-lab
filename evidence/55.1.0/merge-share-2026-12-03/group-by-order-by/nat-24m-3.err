@@ -1,0 +1,23 @@
+Not enough memory to continue external sort. Consider increasing the memory limit config: 'datafusion.runtime.memory_limit', or decreasing the config: 'datafusion.execution.sort_spill_reservation_bytes'.
+caused by
+Resources exhausted: Additional allocation failed for ExternalSorterMerge[7] with top memory consumers (across reservations) as:
+  ExternalSorterMerge[3]#32(can spill: false) consumed 5.0 MB, peak 5.0 MB,
+  ExternalSorterMerge[4]#35(can spill: false) consumed 4.5 MB, peak 4.5 MB,
+  FinalHashAggregateStream[5]#36(can spill: true) consumed 2.0 MB, peak 2.2 MB,
+  FinalHashAggregateStream[1]#24(can spill: true) consumed 1728.1 KB, peak 1728.1 KB,
+  ExternalSorter[2]#28(can spill: true) consumed 1280.0 KB, peak 1280.0 KB,
+  FinalHashAggregateStream[2]#27(can spill: true) consumed 1147.2 KB, peak 1536.0 KB,
+  FinalHashAggregateStream[0]#21(can spill: true) consumed 1121.3 KB, peak 1536.0 KB,
+  ExternalSorterMerge[5]#39(can spill: false) consumed 1024.0 KB, peak 1024.0 KB,
+  ExternalSorterMerge[6]#49(can spill: false) consumed 1024.0 KB, peak 1024.0 KB,
+  ExternalSorterMerge[0]#23(can spill: false) consumed 1024.0 KB, peak 1024.0 KB,
+  ExternalSorterMerge[1]#26(can spill: false) consumed 1024.0 KB, peak 1024.0 KB,
+  ExternalSorterMerge[2]#29(can spill: false) consumed 1024.0 KB, peak 1024.0 KB,
+  ExternalSorter[1]#25(can spill: true) consumed 960.0 KB, peak 1216.0 KB,
+  ExternalSorter[0]#22(can spill: true) consumed 640.0 KB, peak 1216.0 KB,
+  ExternalSorter[5]#38(can spill: true) consumed 640.0 KB, peak 1280.0 KB,
+  SortPreservingMergeExec[0]#12(can spill: false) consumed 192.0 KB, peak 192.0 KB,
+  DataFusion-Cli#11(can spill: false) consumed 0.0 B, peak 0.0 B,
+  ExternalSorterMerge[7]#52(can spill: false) consumed 0.0 B, peak 1024.0 KB,
+  ExternalSorter[7]#51(can spill: true) consumed 0.0 B, peak 1280.0 KB.
+Error: Failed to allocate additional 1024.0 KB for ExternalSorterMerge[7] with 0.0 B already allocated for this reservation - 0.0 B remain available for the total memory pool: fair(pool_size: 24.0 MB)

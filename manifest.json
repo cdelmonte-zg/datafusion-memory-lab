@@ -1,0 +1,823 @@
+{
+ "laboratory": "datafusion-memory-lab",
+ "article": "Why queries spill with free memory",
+ "primary_datafusion": {
+  "release": "56.0.0",
+  "commit": "7e7ae72a820e2bf87da1205b96639fba334ed2f7"
+ },
+ "machine": {
+  "os": "Linux x86_64",
+  "hardware_threads": 32,
+  "note": "one machine for every saved run"
+ },
+ "outcome_reading": "from the outputs (scripts/tally.py and this script); the CLI exit status is 0 also when a query fails and is not used",
+ "experiments": [
+  {
+   "id": "E1-greedy-fair-120m",
+   "datafusion": {
+    "release": "56.0.0",
+    "commit": "7e7ae72a820e2bf87da1205b96639fba334ed2f7"
+   },
+   "build": {
+    "kind": "stock",
+    "command": "cargo build --release -p datafusion-cli",
+    "profile": "release profile of the tree (lto, codegen-units = 1, strip)",
+    "rust_toolchain": {
+     "value": "1.99.1",
+     "basis": "pinned by rust-toolchain.toml of the tree; the compiler was not recorded when the binary was built"
+    },
+    "build_date": {
+     "value": null,
+     "unavailable": "not recorded"
+    }
+   },
+   "dataset": {
+    "command": "sql/make_data.sql, read with -f before every query",
+    "rows": 2000000,
+    "target_partitions": 8,
+    "storage": "in memory, created anew by each process"
+   },
+   "sql": "sql/group-by.sql",
+   "memory_limit": "120m",
+   "partitions": 8,
+   "sort_margin_bytes": "default (not used by this query)",
+   "cells": {
+    "greedy": {
+     "runs": 3,
+     "outcomes": {
+      "completed": 3
+     },
+     "metrics_of_completed_runs": {
+      "AggregateExec: mode=FinalPartitioned spill_count=0 spilled_bytes=0.0 B": 3
+     }
+    },
+    "fair": {
+     "runs": 3,
+     "outcomes": {
+      "completed": 3
+     },
+     "metrics_of_completed_runs": {
+      "AggregateExec: mode=FinalPartitioned spill_count=16 spilled_bytes=30.6 MB": 3
+     }
+    }
+   },
+   "evidence": [
+    "evidence/56.0.0/common/"
+   ]
+  },
+  {
+   "id": "E2-sort-40m",
+   "datafusion": {
+    "release": "56.0.0",
+    "commit": "7e7ae72a820e2bf87da1205b96639fba334ed2f7"
+   },
+   "build": {
+    "kind": "stock",
+    "command": "cargo build --release -p datafusion-cli",
+    "profile": "release profile of the tree (lto, codegen-units = 1, strip)",
+    "rust_toolchain": {
+     "value": "1.99.1",
+     "basis": "pinned by rust-toolchain.toml of the tree; the compiler was not recorded when the binary was built"
+    },
+    "build_date": {
+     "value": null,
+     "unavailable": "not recorded"
+    }
+   },
+   "dataset": {
+    "command": "sql/make_data.sql, read with -f before every query",
+    "rows": 2000000,
+    "target_partitions": 8,
+    "storage": "in memory, created anew by each process"
+   },
+   "sql": "sql/order-by.sql",
+   "memory_limit": "40m",
+   "partitions": 8,
+   "sort_margin_bytes": 10485760,
+   "cells": {
+    "fair": {
+     "runs": 3,
+     "outcomes": {
+      "refused:ExternalSorterMerge": 3
+     }
+    },
+    "greedy": {
+     "runs": 3,
+     "outcomes": {
+      "refused:ExternalSorterMerge": 3
+     }
+    }
+   },
+   "evidence": [
+    "evidence/56.0.0/common/"
+   ]
+  },
+  {
+   "id": "E3-pool-tests",
+   "datafusion": {
+    "release": "56.0.0",
+    "crate": "datafusion-execution =56.0.0 from crates.io (see pool-test/Cargo.lock)"
+   },
+   "build": {
+    "kind": "cargo test",
+    "command": "cargo test --test fair_pool -- --nocapture --test-threads=1",
+    "rust_toolchain": {
+     "value": null,
+     "unavailable": "not recorded for the saved output; edition 2024 needs 1.85 or later"
+    }
+   },
+   "deterministic": true,
+   "result": "test result: ok. 5 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s",
+   "evidence": [
+    "pool-test/tests/fair_pool.rs",
+    "pool-test/result-56.0.0.txt"
+   ]
+  },
+  {
+   "id": "E4-numerator-160m",
+   "datafusion": {
+    "release": "56.0.0",
+    "commit": "7e7ae72a820e2bf87da1205b96639fba334ed2f7"
+   },
+   "build": {
+    "kind": "stock",
+    "command": "cargo build --release -p datafusion-cli",
+    "profile": "release profile of the tree (lto, codegen-units = 1, strip)",
+    "rust_toolchain": {
+     "value": "1.99.1",
+     "basis": "pinned by rust-toolchain.toml of the tree; the compiler was not recorded when the binary was built"
+    },
+    "build_date": {
+     "value": null,
+     "unavailable": "not recorded"
+    }
+   },
+   "dataset": {
+    "command": "sql/make_data.sql, read with -f before every query",
+    "rows": 2000000,
+    "target_partitions": 8,
+    "storage": "in memory, created anew by each process"
+   },
+   "memory_limit": "160m",
+   "partitions": 8,
+   "cells": {
+    "greedy, margin 10485760": {
+     "runs": 6,
+     "outcomes": {
+      "completed": 6
+     },
+     "metrics_of_completed_runs": {
+      "SortExec spill_count=0 spilled_bytes=0.0 B": 6
+     },
+     "sql": "sql/gbo-margin-10485760.sql"
+    },
+    "fair, margin 10485760": {
+     "runs": 16,
+     "outcomes": {
+      "completed": 16
+     },
+     "metrics_of_completed_runs": {
+      "SortExec spill_count=16 spilled_bytes=30.6 MB": 16
+     },
+     "sql": "sql/gbo-margin-10485760.sql"
+    },
+    "fair, margin 0": {
+     "runs": 16,
+     "outcomes": {
+      "completed": 16
+     },
+     "metrics_of_completed_runs": {
+      "SortExec spill_count=0 spilled_bytes=0.0 B": 16
+     },
+     "sql": "sql/gbo-margin-0.sql"
+    }
+   },
+   "evidence": [
+    "evidence/56.0.0/section4/",
+    "evidence/56.0.0/section4-rerun/"
+   ],
+   "note": "section4/ was typed as shell loops; section4-rerun/ was made by the runner now at scripts/run-section4.sh"
+  },
+  {
+   "id": "E5-denominator-4m",
+   "datafusion": {
+    "release": "56.0.0",
+    "commit": "7e7ae72a820e2bf87da1205b96639fba334ed2f7"
+   },
+   "build": {
+    "kind": "stock",
+    "command": "cargo build --release -p datafusion-cli",
+    "profile": "release profile of the tree (lto, codegen-units = 1, strip)",
+    "rust_toolchain": {
+     "value": "1.99.1",
+     "basis": "pinned by rust-toolchain.toml of the tree; the compiler was not recorded when the binary was built"
+    },
+    "build_date": {
+     "value": null,
+     "unavailable": "not recorded"
+    }
+   },
+   "dataset": {
+    "command": "sql/make_data.sql, read with -f before every query",
+    "rows": 2000000,
+    "target_partitions": 8,
+    "storage": "in memory, created anew by each process"
+   },
+   "memory_limit": "4m",
+   "policy": "fair",
+   "partitions": 8,
+   "cells": {
+    "GROUP BY alone": {
+     "runs": 16,
+     "outcomes": {
+      "completed": 16
+     },
+     "sql": "sql/group-by.sql"
+    },
+    "with ORDER BY, margin 1048576": {
+     "runs": 16,
+     "outcomes": {
+      "refused:ExternalSorterMerge": 4,
+      "refused:FinalHashAggregateStream": 12
+     },
+     "aggregate_refusals": {
+      "asks 256.0 KB, holds 0.0 B, share 195.0 KB": 1,
+      "asks 256.0 KB, holds 0.0 B, share 204.8 KB": 1,
+      "asks 256.0 KB, holds 0.0 B, share 215.6 KB": 3,
+      "asks 256.0 KB, holds 0.0 B, share 227.6 KB": 4,
+      "asks 256.0 KB, holds 0.0 B, share 240.9 KB": 3
+     },
+     "sql": "sql/gbo-margin-1048576.sql"
+    },
+    "with ORDER BY, margin 0": {
+     "runs": 16,
+     "outcomes": {
+      "refused:ExternalSorterMerge": 2,
+      "refused:FinalHashAggregateStream": 14
+     },
+     "aggregate_refusals": {
+      "asks 256.0 KB, holds 0.0 B, share 186.2 KB": 1,
+      "asks 256.0 KB, holds 0.0 B, share 215.6 KB": 5,
+      "asks 256.0 KB, holds 0.0 B, share 227.6 KB": 4,
+      "asks 256.0 KB, holds 0.0 B, share 240.9 KB": 4
+     },
+     "sql": "sql/gbo-margin-0.sql"
+    }
+   },
+   "evidence": [
+    "evidence/56.0.0/section4/",
+    "evidence/56.0.0/section4-rerun/"
+   ]
+  },
+  {
+   "id": "E6-common-10-12m",
+   "policy": "fair",
+   "partitions": 8,
+   "dataset": {
+    "command": "sql/make_data.sql, read with -f before every query",
+    "rows": 2000000,
+    "target_partitions": 8,
+    "storage": "in memory, created anew by each process"
+   },
+   "by_release": {
+    "56.0.0": {
+     "datafusion": {
+      "release": "56.0.0",
+      "commit": "7e7ae72a820e2bf87da1205b96639fba334ed2f7"
+     },
+     "build": {
+      "kind": "stock",
+      "command": "cargo build --release -p datafusion-cli",
+      "profile": "release profile of the tree (lto, codegen-units = 1, strip)",
+      "rust_toolchain": {
+       "value": "1.99.1",
+       "basis": "pinned by rust-toolchain.toml of the tree; the compiler was not recorded when the binary was built"
+      },
+      "build_date": {
+       "value": null,
+       "unavailable": "not recorded"
+      }
+     },
+     "evidence": [
+      "evidence/56.0.0/common/"
+     ],
+     "cells": {
+      "group-by, 10m": {
+       "runs": 8,
+       "outcomes": {
+        "completed": 8
+       }
+      },
+      "gbo-margin-0, 10m": {
+       "runs": 8,
+       "outcomes": {
+        "refused:ExternalSorterMerge": 8
+       }
+      },
+      "gbo-margin-262144, 10m": {
+       "runs": 8,
+       "outcomes": {
+        "refused:ExternalSorterMerge": 7,
+        "refused:SortPreservingMergeExec": 1
+       }
+      },
+      "gbo-margin-1048576, 10m": {
+       "runs": 8,
+       "outcomes": {
+        "refused:ExternalSorterMerge": 8
+       }
+      },
+      "group-by, 12m": {
+       "runs": 8,
+       "outcomes": {
+        "completed": 8
+       }
+      },
+      "gbo-margin-0, 12m": {
+       "runs": 8,
+       "outcomes": {
+        "refused:ExternalSorterMerge": 4,
+        "refused:SortPreservingMergeExec": 4
+       }
+      },
+      "gbo-margin-262144, 12m": {
+       "runs": 8,
+       "outcomes": {
+        "refused:ExternalSorterMerge": 8
+       }
+      },
+      "gbo-margin-1048576, 12m": {
+       "runs": 8,
+       "outcomes": {
+        "refused:ExternalSorterMerge": 8
+       }
+      }
+     }
+    },
+    "55.3.0": {
+     "datafusion": {
+      "release": "55.3.0",
+      "commit": "7941823cf077678fef337a29f8307e5d721d1fc8"
+     },
+     "build": {
+      "kind": "stock",
+      "command": "cargo build --release -p datafusion-cli",
+      "profile": "release profile of the tree (lto, codegen-units = 1, strip)",
+      "rust_toolchain": {
+       "value": "1.97.0",
+       "basis": "pinned by rust-toolchain.toml of the tree; the compiler was not recorded when the binary was built"
+      },
+      "build_date": {
+       "value": null,
+       "unavailable": "not recorded"
+      }
+     },
+     "evidence": [
+      "evidence/55.3.0/common/"
+     ],
+     "cells": {
+      "group-by, 10m": {
+       "runs": 8,
+       "outcomes": {
+        "completed": 8
+       }
+      },
+      "gbo-margin-0, 10m": {
+       "runs": 8,
+       "outcomes": {
+        "refused:FinalHashAggregateStream": 8
+       },
+       "aggregate_refusals": {
+        "asks 610.9 KB, holds 93.2 KB, share 640.0 KB": 3,
+        "asks 611.2 KB, holds 92.9 KB, share 640.0 KB": 4,
+        "asks 613.4 KB, holds 90.7 KB, share 640.0 KB": 1
+       }
+      },
+      "gbo-margin-262144, 10m": {
+       "runs": 8,
+       "outcomes": {
+        "refused:ExternalSorterMerge": 8
+       }
+      },
+      "gbo-margin-1048576, 10m": {
+       "runs": 8,
+       "outcomes": {
+        "refused:ExternalSorterMerge": 2,
+        "refused:FinalHashAggregateStream": 6
+       },
+       "aggregate_refusals": {
+        "asks 194.0 KB, holds 284.9 KB, share 448.0 KB": 1,
+        "asks 194.6 KB, holds 283.7 KB, share 448.0 KB": 1,
+        "asks 197.7 KB, holds 277.5 KB, share 384.0 KB": 1,
+        "asks 197.7 KB, holds 277.5 KB, share 448.0 KB": 1,
+        "asks 198.2 KB, holds 275.4 KB, share 448.0 KB": 1,
+        "asks 416.1 KB, holds 0.0 B, share 384.0 KB": 1
+       }
+      },
+      "group-by, 12m": {
+       "runs": 8,
+       "outcomes": {
+        "completed": 8
+       }
+      },
+      "gbo-margin-0, 12m": {
+       "runs": 8,
+       "outcomes": {
+        "refused:FinalHashAggregateStream": 8
+       },
+       "aggregate_refusals": {
+        "asks 192.0 KB, holds 511.8 KB, share 475.4 KB": 1,
+        "asks 192.0 KB, holds 512.1 KB, share 597.3 KB": 1,
+        "asks 192.0 KB, holds 512.1 KB, share 658.3 KB": 1,
+        "asks 192.0 KB, holds 512.1 KB, share 694.9 KB": 1,
+        "asks 256.0 KB, holds 0.0 B, share 232.7 KB": 1,
+        "asks 611.2 KB, holds 92.9 KB, share 597.3 KB": 1,
+        "asks 611.2 KB, holds 92.9 KB, share 694.9 KB": 1,
+        "asks 613.4 KB, holds 90.7 KB, share 694.9 KB": 1
+       }
+      },
+      "gbo-margin-262144, 12m": {
+       "runs": 8,
+       "outcomes": {
+        "refused:ExternalSorterMerge": 5,
+        "refused:FinalHashAggregateStream": 3
+       },
+       "aggregate_refusals": {
+        "asks 277.1 KB, holds 117.8 KB, share 329.1 KB": 1,
+        "asks 97.2 KB, holds 511.7 KB, share 402.3 KB": 1,
+        "asks 98.9 KB, holds 138.2 KB, share 223.4 KB": 1
+       }
+      },
+      "gbo-margin-1048576, 12m": {
+       "runs": 8,
+       "outcomes": {
+        "refused:ExternalSorterMerge": 6,
+        "refused:FinalHashAggregateStream": 2
+       },
+       "aggregate_refusals": {
+        "asks 274.7 KB, holds 122.8 KB, share 365.7 KB": 1,
+        "asks 611.2 KB, holds 92.9 KB, share 640.0 KB": 1
+       }
+      }
+     }
+    }
+   },
+   "note": "made by an earlier form of the runner: the SQL was read from outside the output directory; it is in sql/"
+  },
+  {
+   "id": "E7-trace-timed",
+   "datafusion": {
+    "release": "56.0.0",
+    "commit": "7e7ae72a820e2bf87da1205b96639fba334ed2f7"
+   },
+   "build": {
+    "kind": "stock",
+    "command": "cargo build --release -p datafusion-cli",
+    "profile": "release profile of the tree (lto, codegen-units = 1, strip)",
+    "rust_toolchain": {
+     "value": "1.99.1",
+     "basis": "pinned by rust-toolchain.toml of the tree; the compiler was not recorded when the binary was built"
+    },
+    "build_date": {
+     "value": null,
+     "unavailable": "not recorded"
+    },
+    "wrapper": "strace -f -tt -e trace=openat,write"
+   },
+   "sql": "sql/gbo-margin-1048576.sql",
+   "memory_limit": "4m",
+   "policy": "fair",
+   "runs": 3,
+   "observed": [
+    "run1: refused FinalHashAggregateStream[6], 0.0 B held, share 215.6 KB | before the error: 248 aggregate spill files created, 0 reopened | after: 0 created, 0 reopened",
+    "run2: refused FinalHashAggregateStream[5], 0.0 B held, share 240.9 KB | before the error: 248 aggregate spill files created, 3 reopened | after: 0 created, 0 reopened",
+    "run3: refused FinalHashAggregateStream[2], 0.0 B held, share 240.9 KB | before the error: 248 aggregate spill files created, 0 reopened | after: 0 created, 1 reopened"
+   ],
+   "evidence": [
+    "evidence/56.0.0/trace-timed/"
+   ]
+  },
+  {
+   "id": "E8-replay-diagnostic",
+   "datafusion": {
+    "release": "56.0.0",
+    "commit": "7e7ae72a820e2bf87da1205b96639fba334ed2f7"
+   },
+   "build": {
+    "kind": "diagnostic",
+    "patch": "diagnostic/instrumentation.patch",
+    "patch_sha256": "e01b3d43a4236274201284711efdfb6f364841d7c2b2b455984f4b9be9e673ab",
+    "original_patch_sha256": "194f71dc644054e30a11776b4fd561142d8a7875995206a41af4c85bf8fabfaf",
+    "command": "CARGO_PROFILE_RELEASE_STRIP=false CARGO_PROFILE_RELEASE_DEBUG=line-tables-only cargo build --release -p datafusion-cli",
+    "rust_toolchain": {
+     "value": "1.99.1",
+     "basis": "pinned by rust-toolchain.toml of the tree; the compiler was not recorded when the binary was built"
+    }
+   },
+   "memory_limit": "4m",
+   "policy": "fair",
+   "partitions": 8,
+   "dataset": {
+    "command": "sql/make_data.sql, read with -f before every query",
+    "rows": 2000000,
+    "target_partitions": 8,
+    "storage": "in memory, created anew by each process"
+   },
+   "cells": {
+    "margin 1048576": {
+     "runs": 6,
+     "outcomes": {
+      "refused:ExternalSorterMerge": 1,
+      "refused:FinalHashAggregateStream": 5
+     },
+     "aggregate_refusals": {
+      "asks 256.0 KB, holds 0.0 B, share 215.6 KB": 1,
+      "asks 256.0 KB, holds 0.0 B, share 227.6 KB": 1,
+      "asks 256.0 KB, holds 0.0 B, share 240.9 KB": 3
+     },
+     "sql": "sql/gbo-margin-1048576.sql"
+    },
+    "margin 0": {
+     "runs": 6,
+     "outcomes": {
+      "refused:ExternalSorterMerge": 2,
+      "refused:FinalHashAggregateStream": 4
+     },
+     "aggregate_refusals": {
+      "asks 256.0 KB, holds 0.0 B, share 227.6 KB": 1,
+      "asks 256.0 KB, holds 0.0 B, share 240.9 KB": 3
+     },
+     "sql": "sql/gbo-margin-0.sql"
+    }
+   },
+   "evidence": [
+    "diagnostic/SPILL-REPLAY-TRACE.md",
+    "diagnostic/diag-margin-0-run-2-partition-6.txt",
+    "diagnostic/diag-margin-1048576-run-5-partition-5.txt",
+    "diagnostic/checksums-public.sha256",
+    "diagnostic/checksums-original.sha256",
+    "diagnostic/raw/ (full release archive only)"
+   ]
+  },
+  {
+   "id": "H1-55.1.0-first-runs",
+   "datafusion": {
+    "release": "55.1.0",
+    "commit": "7d3835c71f30cbd3c3ae4041732267f1f453097a"
+   },
+   "build": {
+    "kind": "stock",
+    "command": "cargo build --release -p datafusion-cli",
+    "profile": "release profile of the tree (lto, codegen-units = 1, strip)",
+    "rust_toolchain": {
+     "value": "1.97.0",
+     "basis": "pinned by rust-toolchain.toml of the tree; the compiler was not recorded when the binary was built"
+    },
+    "build_date": {
+     "value": null,
+     "unavailable": "not recorded"
+    }
+   },
+   "runner": "historical/run_all.sh",
+   "evidence": [
+    "evidence/55.1.0/runs-2026-10-31/"
+   ],
+   "date": "2026-10-31"
+  },
+  {
+   "id": "H2-55.1.0-audit-rerun",
+   "datafusion": {
+    "release": "55.1.0",
+    "commit": "7d3835c71f30cbd3c3ae4041732267f1f453097a"
+   },
+   "build": {
+    "kind": "stock",
+    "command": "cargo build --release -p datafusion-cli",
+    "profile": "release profile of the tree (lto, codegen-units = 1, strip)",
+    "rust_toolchain": {
+     "value": "1.97.0",
+     "basis": "pinned by rust-toolchain.toml of the tree; the compiler was not recorded when the binary was built"
+    },
+    "build_date": {
+     "value": null,
+     "unavailable": "not recorded"
+    }
+   },
+   "runner": "historical/run_all.sh",
+   "evidence": [
+    "evidence/55.1.0/audit-2026-11-23/"
+   ],
+   "date": "2026-11-23"
+  },
+  {
+   "id": "H3-55.1.0-merge-share",
+   "datafusion": {
+    "release": "55.1.0",
+    "commit": "7d3835c71f30cbd3c3ae4041732267f1f453097a"
+   },
+   "build": {
+    "kind": "stock",
+    "command": "cargo build --release -p datafusion-cli",
+    "profile": "release profile of the tree (lto, codegen-units = 1, strip)",
+    "rust_toolchain": {
+     "value": "1.97.0",
+     "basis": "pinned by rust-toolchain.toml of the tree; the compiler was not recorded when the binary was built"
+    },
+    "build_date": {
+     "value": null,
+     "unavailable": "not recorded"
+    }
+   },
+   "runner": {
+    "value": null,
+    "unavailable": "typed as shell loops; commands in evidence/55.1.0/merge-share-2026-12-03/NOTE.md"
+   },
+   "cells": {
+    "GROUP BY ORDER BY, margin 1048576, fair, 10 to 24 MB": {
+     "runs": 33,
+     "outcomes": {
+      "refused:ExternalSorterMerge": 24,
+      "refused:FinalHashAggregateStream": 9
+     },
+     "aggregate_refusals": {
+      "asks 193.6 KB, holds 284.9 KB, share 448.0 KB": 1,
+      "asks 194.0 KB, holds 284.9 KB, share 448.0 KB": 4,
+      "asks 195.6 KB, holds 281.1 KB, share 448.0 KB": 2,
+      "asks 196.4 KB, holds 279.9 KB, share 448.0 KB": 1,
+      "asks 613.4 KB, holds 90.7 KB, share 512.0 KB": 1
+     }
+    },
+    "margin 0, fair, 10 and 12 MB": {
+     "runs": 16,
+     "outcomes": {
+      "refused:ExternalSorterMerge": 1,
+      "refused:FinalHashAggregateStream": 15
+     },
+     "aggregate_refusals": {
+      "asks 192.0 KB, holds 512.1 KB, share 621.7 KB": 1,
+      "asks 192.0 KB, holds 512.1 KB, share 658.3 KB": 1,
+      "asks 192.0 KB, holds 512.1 KB, share 694.9 KB": 1,
+      "asks 262.0 KB, holds 147.0 KB, share 384.0 KB": 1,
+      "asks 610.9 KB, holds 93.2 KB, share 469.3 KB": 1,
+      "asks 610.9 KB, holds 93.2 KB, share 512.0 KB": 1,
+      "asks 610.9 KB, holds 93.2 KB, share 640.0 KB": 2,
+      "asks 611.2 KB, holds 92.9 KB, share 475.4 KB": 1,
+      "asks 611.2 KB, holds 92.9 KB, share 571.4 KB": 1,
+      "asks 611.2 KB, holds 92.9 KB, share 608.0 KB": 1,
+      "asks 611.2 KB, holds 92.9 KB, share 640.0 KB": 3,
+      "asks 97.2 KB, holds 511.7 KB, share 475.4 KB": 1
+     }
+    },
+    "GROUP BY alone, fair, 10 and 12 MB": {
+     "runs": 16,
+     "outcomes": {
+      "completed": 16
+     }
+    }
+   },
+   "evidence": [
+    "evidence/55.1.0/merge-share-2026-12-03/"
+   ],
+   "date": "2026-12-03"
+  }
+ ],
+ "validation": {
+  "id": "V1-clean-environment",
+  "date": "2026-12-03",
+  "purpose": "check of the reproduction instructions from fresh directories; not evidence for the article",
+  "report": "validation/clean-2026-12-03/REPORT.md",
+  "directory": {
+   "path": "validation/clean-2026-12-03",
+   "files": 24,
+   "sha256_of_file_list": "e64f8d8158332c46ace8ac39716ed6818869d637c09cdd4870b35436f4169b24"
+  },
+  "stock_build": {
+   "observed": [
+    "commit: 7e7ae72a820e2bf87da1205b96639fba334ed2f7",
+    "tree status: 0 changed files",
+    "rustc 1.99.1 (58cf8f9c3 2026-10-13)",
+    "cargo 1.99.1 (5f94df478 2026-08-27)",
+    "datafusion-cli 56.0.0"
+   ]
+  },
+  "diagnostic_build": {
+   "observed": [
+    "commit: 7e7ae72a820e2bf87da1205b96639fba334ed2f7",
+    " 5 files changed, 26 insertions(+)",
+    "rustc 1.99.1 (58cf8f9c3 2026-10-13)",
+    "cargo 1.99.1 (5f94df478 2026-08-27)",
+    "datafusion-cli 56.0.0"
+   ]
+  },
+  "pool_tests": {
+   "toolchain_observed": [
+    "rustc 1.99.1 (58cf8f9c3 2026-10-13)",
+    "cargo 1.99.1 (5f94df478 2026-08-27)"
+   ],
+   "result": "test result: ok. 5 passed"
+  },
+  "note": "compiler versions observed in this run only; they are not assigned to the saved runs"
+ },
+ "evidence_directories": {
+  "evidence/55.1.0/audit-2026-11-23/": {
+   "path": "evidence/55.1.0/audit-2026-11-23",
+   "files": 102,
+   "sha256_of_file_list": "3a96a15451ee51d72f2d25c555f9ca3090255f1811b2457d6a8d89787be042ec"
+  },
+  "evidence/55.1.0/merge-share-2026-12-03/": {
+   "path": "evidence/55.1.0/merge-share-2026-12-03",
+   "files": 248,
+   "sha256_of_file_list": "1b73809f776defdfb8104d55d9cee9f1a488ba5da8fdc87f6e0f834e31f3fc28"
+  },
+  "evidence/55.1.0/runs-2026-10-31/": {
+   "path": "evidence/55.1.0/runs-2026-10-31",
+   "files": 74,
+   "sha256_of_file_list": "7227a69d1200feac9733d3390539c5697daf9cd1e6e18b29af8b3b9c8f55b5f4"
+  },
+  "evidence/55.3.0/common/": {
+   "path": "evidence/55.3.0/common",
+   "files": 231,
+   "sha256_of_file_list": "1a14f1dabd4095303ec8d12f40a44e8370b9d072521011232a2b6d9a54ae43e2"
+  },
+  "evidence/56.0.0/common/": {
+   "path": "evidence/56.0.0/common",
+   "files": 231,
+   "sha256_of_file_list": "465c9295b15f3cade885ebcd61d51d7f43bdb8549417bde8ccd873f17c26cb57"
+  },
+  "evidence/56.0.0/exploratory/": {
+   "path": "evidence/56.0.0/exploratory",
+   "files": 63,
+   "sha256_of_file_list": "052031f48e499960e9402f750ac132d0e9dbc1b971e352d5a114df496b5ef5ae"
+  },
+  "evidence/56.0.0/section4-rerun/": {
+   "path": "evidence/56.0.0/section4-rerun",
+   "files": 198,
+   "sha256_of_file_list": "c32fd5bf10112455feb0ec8001495d44f8d6b0696631e013f3c3eab1a5bc6747"
+  },
+  "evidence/56.0.0/section4/": {
+   "path": "evidence/56.0.0/section4",
+   "files": 196,
+   "sha256_of_file_list": "0b86f3961c87c3b7e9b24daa54bcd6bcf5d4e66d452c84dd525a9bac835d92f2"
+  },
+  "evidence/56.0.0/trace-timed/": {
+   "path": "evidence/56.0.0/trace-timed",
+   "files": 8,
+   "sha256_of_file_list": "2da89a473c2c794c9dcb5fc001c41d4262ff229e97fd3e18f277d873b946a706"
+  }
+ },
+ "files_sha256": {
+  ".gitignore": "bd0793debaaaae89b86445639453c2539c568d713ff302b0f4583d4bdb5496c7",
+  "EVIDENCE.md": "2bc0492230c87bba23b53eccdf8d2f96a02f2ccf0fba45cb158d673fe064fb81",
+  "LICENSE": "232588dc9ad2096eb589a4f46bd58aafc3b57a38b146196c3d38dec884359888",
+  "NOTICE": "79916102b111d2baa110fa1f6a9614e2f215f1dec18dc4bfffddf8676f9f40cf",
+  "README.md": "c1aca15b48634af6bda3f9f2dd99051d16d7c5f5a6ed5cf6eac126df5460e572",
+  "diagnostic/ANONYMISATION.md": "6122f006afc0c12345c4efe9ddc8a0e6df44f9ef8cb53d3933bc74566c67abb3",
+  "diagnostic/SPILL-REPLAY-TRACE.md": "6a1876beb5640c2d3ae8f4dc31f929b018a4d9e688da586fbdea51dd09d77e05",
+  "diagnostic/anonymise.sh": "d634a76036ec66d3fe774c65e491aa8590716dfad0279e7c6b54e6ae482749b0",
+  "diagnostic/build-diagnostic.sh": "3559cfd645630dc3e4a4ff7669bb0a0498dfa5755aa74ac3e3329bddce80de66",
+  "diagnostic/checksums-original.sha256": "69c86f7ec17b3eeeaff84ebaefef9c6d5baba2df75968416903b4fc956d6d656",
+  "diagnostic/checksums-public.sha256": "0b5c6c858cfeb79172041b2f6d61bed923578bc082d29f42782755c64125957e",
+  "diagnostic/diag-margin-0-run-2-partition-6.txt": "de35f19259d633df34042b01a6ef18bc32b85c3ba19f56bd5323956ddee92d12",
+  "diagnostic/diag-margin-1048576-run-5-partition-5.txt": "d7d9999d6194dfca9c375687bb28e64b4958bb6b4af5582312d8c56dcd94deb0",
+  "diagnostic/extract-trace.py": "b5ba06b3e3d919c11767feadebb34a38d0f92ad8b6d1ef9a463fd886c408bdab",
+  "diagnostic/instrumentation.original.patch": "194f71dc644054e30a11776b4fd561142d8a7875995206a41af4c85bf8fabfaf",
+  "diagnostic/instrumentation.patch": "e01b3d43a4236274201284711efdfb6f364841d7c2b2b455984f4b9be9e673ab",
+  "diagnostic/run-diagnostic.sh": "84d1a2ce9254dbbb08454f3bb87727416954dab80107ea490d6656d98248d5a2",
+  "diagnostic/summarize.py": "1d8113c9c77c8bdc3f5d8d43f4b45d4a6f0b310e2f261ffb2e8e7ccabde99d54",
+  "historical/group-by-order-by-merge-share.sql": "b6b19c1197f4730f8244f4fd708df756fcc5ec1fe1a4ac777b18b29055de2f69",
+  "historical/order-by-merge-share.sql": "838af24888cc0b6578752cf6cc6bebb959a1baf472c88049cf5672d6e79ad7db",
+  "historical/run_all.sh": "4672ae01d7b34fdbb8e0c3c916d708cd91c645fd46a15d67efee3848d8c58bea",
+  "historical/sort-merge-share.sql": "0de37e79788df6076fe37f1465cbdeacdad47fc2166c595096f6737e92e84e58",
+  "historical/sort-window.sql": "617538bc13410a26fe75bfc50338f08671e37f01923a94da23287dc269706eae",
+  "pool-test/Cargo.lock": "82124084c5c3d356147d746fcd26b44eae3fa0f1348469086b374486435323d8",
+  "pool-test/Cargo.toml": "8e652e807198abe109aae8165648bcc82cddcfd1fcc0ec39ac875d545f87b70e",
+  "pool-test/result-56.0.0.txt": "619e7af1a8f08ffa3e2f5e3d7615b27be4cf4c7bfea3f2c91d54885c26510f55",
+  "pool-test/rust-toolchain.toml": "2459c4ef4c74e7ff92a4e5d1f98994385ab8ccb4b91a515f2b71cfac7d8acb27",
+  "pool-test/src/lib.rs": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+  "pool-test/tests/fair_pool.rs": "f658c465330601da15de2b76e852749b8e5b526d8039c3d2c1aa6821070cac59",
+  "recordings/pool-policies.cast": "1d0686c9a0891960967981f707d2a4d6b87614b48a0169617f48322c8de62f91",
+  "recordings/unspillable.cast": "33d0a1be9244d473dd099835b6dc6372ad7d827504b50854bd0a7a7ee62d2ed8",
+  "scripts/check-staging.sh": "e6c03b7d7d9c421757c2f72d6dfc22e2632ee2da91799d5c9ec10cb7ef0a54d5",
+  "scripts/common.sh": "19946e88b61d31b09417622a299cfe0cff4e9ef260cc34f352f85dbc83a1804d",
+  "scripts/demo-pool-policies.sh": "be19e081f3ed59bce69592131c4416ac4af2be77123dd8e6b38d1b3ddeadb222",
+  "scripts/demo-unspillable.sh": "aa4d046bb40fe0bc6555a465344ea07937b048d0ebdb5a8edb6446032af644ea",
+  "scripts/get-datafusion.sh": "127a6e4f43b779aa3371d2cd778b3990e5d6ed74e2a8e23f1f32c38f41706a1d",
+  "scripts/make-manifest.py": "1be2900aa3c54d2c65c61298d64eaa126223dbc3ef667b5aeccc842beffc9231",
+  "scripts/package.sh": "3f7420d0d45163ab5f99bce3270b9e0a3a9503e142cb22155ebc33cfe64c9e4a",
+  "scripts/run-common.sh": "f3342d9eea032d8b69f88aabda2fe461ffd65ffbba7e4a73d2cdb1edfa93f57f",
+  "scripts/run-section4.sh": "e26e80d58855fff1c9cec660bc7f4a0b3c7d3a7297aa51ccdb20288748545b89",
+  "scripts/tally.py": "b11206928d2f2f89e7a844d304045110ec86eaf48e54670deb8a2fe8cf4d00a7",
+  "sql/consumers.sql": "d011e27206ea5b3eca99581bf07164c9a202bb18bfdf12c16110497736c073cd",
+  "sql/gbo-margin-0.sql": "fd70a06185e53fef0e56a3058914f4f7031d285455278cc9236cf2b2ddc39f4a",
+  "sql/gbo-margin-1048576.sql": "b6b19c1197f4730f8244f4fd708df756fcc5ec1fe1a4ac777b18b29055de2f69",
+  "sql/gbo-margin-10485760.sql": "4952fee2efa08c32c2f4061d9ce8954183f71e66ec7dc171aa33c10e972519f7",
+  "sql/gbo-margin-262144.sql": "1d95f7f364ec93ce196de7312b9f24d482d7ed89fa75dbc1dc96a87e463e8b30",
+  "sql/group-by.sql": "a27f3e94aac1d081bc9f6d7ef4e4defa88f11a74ea5422e3da20e03ed3ab925b",
+  "sql/make_data.sql": "8557e67e76bb339ae50e6611476785f56b3a26c592c10fa8251d019754bdb48b",
+  "sql/order-by-margin-0.sql": "e08ac1d8f07a2f0562b980346231e3fe9ed491113f221e81900088efaeb89272",
+  "sql/order-by-margin-1048576.sql": "838af24888cc0b6578752cf6cc6bebb959a1baf472c88049cf5672d6e79ad7db",
+  "sql/order-by-margin-10485760.sql": "1b9b0e7bdd984b442792055c963e57ffd2a86a637df7a156f4ae33d4185b1d44",
+  "sql/order-by.sql": "45466fd0bbaab8e2602d389f3d7c3571e0b3160ef99f3923f7339860b6be8c3d",
+  "sql/plans.sql": "f97227e5d68e26274ea9206d439988e633e16d66523843c0d9d0d2fcd7d6b445"
+ }
+}

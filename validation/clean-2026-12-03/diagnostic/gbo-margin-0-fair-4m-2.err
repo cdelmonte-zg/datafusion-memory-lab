@@ -1,0 +1,801 @@
+DIAG reject consumer=FinalHashAggregateStream[0] id=21 reservation=0x200040e0278 held=5496 additional=502528 num_spill=32 unspillable=0 spillable=44800 share=131072
+DIAG input-refusal-spill consumer_id=21 reservation=0x200040e0278 held=5496 groups=8192
+DIAG reject consumer=FinalHashAggregateStream[3] id=33 reservation=0x200040e1478 held=5496 additional=502528 num_spill=32 unspillable=0 spillable=39408 share=131072
+DIAG input-refusal-spill consumer_id=33 reservation=0x200040e1478 held=5496 groups=8192
+DIAG reject consumer=FinalHashAggregateStream[5] id=49 reservation=0x200040e2078 held=5496 additional=502528 num_spill=32 unspillable=0 spillable=39408 share=131072
+DIAG reject consumer=FinalHashAggregateStream[0] id=21 reservation=0x200040e0278 held=104 additional=507920 num_spill=32 unspillable=0 spillable=34016 share=131072
+DIAG input-refusal-spill consumer_id=49 reservation=0x200040e2078 held=5496 groups=8192
+DIAG input-refusal-spill consumer_id=21 reservation=0x200040e0278 held=104 groups=8192
+DIAG reject consumer=FinalHashAggregateStream[1] id=25 reservation=0x200040e0878 held=5496 additional=502528 num_spill=32 unspillable=0 spillable=34016 share=131072
+DIAG reject consumer=FinalHashAggregateStream[7] id=57 reservation=0x200040e2c78 held=5496 additional=502528 num_spill=32 unspillable=0 spillable=34016 share=131072
+DIAG input-refusal-spill consumer_id=25 reservation=0x200040e0878 held=5496 groups=8192
+DIAG input-refusal-spill consumer_id=57 reservation=0x200040e2c78 held=5496 groups=8192
+DIAG reject consumer=FinalHashAggregateStream[4] id=38 reservation=0x200040e1a78 held=5496 additional=502528 num_spill=32 unspillable=0 spillable=17840 share=131072
+DIAG input-refusal-spill consumer_id=38 reservation=0x200040e1a78 held=5496 groups=8192
+DIAG reject consumer=FinalHashAggregateStream[5] id=49 reservation=0x200040e2078 held=104 additional=507920 num_spill=32 unspillable=0 spillable=12448 share=131072
+DIAG reject consumer=FinalHashAggregateStream[1] id=25 reservation=0x200040e0878 held=104 additional=507920 num_spill=32 unspillable=0 spillable=12448 share=131072
+DIAG input-refusal-spill consumer_id=49 reservation=0x200040e2078 held=104 groups=8192
+DIAG reject consumer=FinalHashAggregateStream[7] id=57 reservation=0x200040e2c78 held=104 additional=507920 num_spill=32 unspillable=0 spillable=12448 share=131072
+DIAG input-refusal-spill consumer_id=25 reservation=0x200040e0878 held=104 groups=8192
+DIAG input-refusal-spill consumer_id=57 reservation=0x200040e2c78 held=104 groups=8192
+DIAG reject consumer=FinalHashAggregateStream[3] id=33 reservation=0x200040e1478 held=104 additional=507920 num_spill=32 unspillable=0 spillable=12448 share=131072
+DIAG reject consumer=FinalHashAggregateStream[0] id=21 reservation=0x200040e0278 held=104 additional=507920 num_spill=32 unspillable=0 spillable=12448 share=131072
+DIAG input-refusal-spill consumer_id=33 reservation=0x200040e1478 held=104 groups=8192
+DIAG input-refusal-spill consumer_id=21 reservation=0x200040e0278 held=104 groups=8192
+DIAG reject consumer=FinalHashAggregateStream[6] id=53 reservation=0x200040e2678 held=5496 additional=502528 num_spill=32 unspillable=0 spillable=12448 share=131072
+DIAG reject consumer=FinalHashAggregateStream[2] id=29 reservation=0x200040e0e78 held=5496 additional=502528 num_spill=32 unspillable=0 spillable=12448 share=131072
+DIAG input-refusal-spill consumer_id=53 reservation=0x200040e2678 held=5496 groups=8192
+DIAG input-refusal-spill consumer_id=29 reservation=0x200040e0e78 held=5496 groups=8192
+DIAG reject consumer=FinalHashAggregateStream[4] id=38 reservation=0x200040e1a78 held=104 additional=507920 num_spill=32 unspillable=0 spillable=7056 share=131072
+DIAG reject consumer=FinalHashAggregateStream[7] id=57 reservation=0x200040e2c78 held=104 additional=507920 num_spill=32 unspillable=0 spillable=7056 share=131072
+DIAG input-refusal-spill consumer_id=38 reservation=0x200040e1a78 held=104 groups=8192
+DIAG input-refusal-spill consumer_id=57 reservation=0x200040e2c78 held=104 groups=8192
+DIAG reject consumer=FinalHashAggregateStream[5] id=49 reservation=0x200040e2078 held=104 additional=507920 num_spill=32 unspillable=0 spillable=7056 share=131072
+DIAG input-refusal-spill consumer_id=49 reservation=0x200040e2078 held=104 groups=8192
+DIAG reject consumer=FinalHashAggregateStream[0] id=21 reservation=0x200040e0278 held=104 additional=507920 num_spill=32 unspillable=0 spillable=7056 share=131072
+DIAG input-refusal-spill consumer_id=21 reservation=0x200040e0278 held=104 groups=8192
+DIAG reject consumer=FinalHashAggregateStream[1] id=25 reservation=0x200040e0878 held=104 additional=507920 num_spill=32 unspillable=0 spillable=1664 share=131072
+DIAG reject consumer=FinalHashAggregateStream[3] id=33 reservation=0x200040e1478 held=104 additional=507920 num_spill=32 unspillable=0 spillable=1664 share=131072
+DIAG input-refusal-spill consumer_id=25 reservation=0x200040e0878 held=104 groups=8192
+DIAG input-refusal-spill consumer_id=33 reservation=0x200040e1478 held=104 groups=8192
+DIAG reject consumer=FinalHashAggregateStream[6] id=53 reservation=0x200040e2678 held=104 additional=507920 num_spill=32 unspillable=0 spillable=1664 share=131072
+DIAG input-refusal-spill consumer_id=53 reservation=0x200040e2678 held=104 groups=8192
+DIAG reject consumer=FinalHashAggregateStream[2] id=29 reservation=0x200040e0e78 held=104 additional=507920 num_spill=32 unspillable=0 spillable=1664 share=131072
+DIAG reject consumer=FinalHashAggregateStream[0] id=21 reservation=0x200040e0278 held=104 additional=507920 num_spill=32 unspillable=0 spillable=1664 share=131072
+DIAG input-refusal-spill consumer_id=29 reservation=0x200040e0e78 held=104 groups=8192
+DIAG input-refusal-spill consumer_id=21 reservation=0x200040e0278 held=104 groups=8192
+DIAG reject consumer=FinalHashAggregateStream[4] id=38 reservation=0x200040e1a78 held=104 additional=507920 num_spill=32 unspillable=0 spillable=1664 share=131072
+DIAG input-refusal-spill consumer_id=38 reservation=0x200040e1a78 held=104 groups=8192
+DIAG reject consumer=FinalHashAggregateStream[5] id=49 reservation=0x200040e2078 held=104 additional=507920 num_spill=32 unspillable=0 spillable=1664 share=131072
+DIAG input-refusal-spill consumer_id=49 reservation=0x200040e2078 held=104 groups=8192
+DIAG reject consumer=FinalHashAggregateStream[2] id=29 reservation=0x200040e0e78 held=104 additional=507920 num_spill=32 unspillable=0 spillable=1664 share=131072
+DIAG input-refusal-spill consumer_id=29 reservation=0x200040e0e78 held=104 groups=8192
+DIAG reject consumer=FinalHashAggregateStream[3] id=33 reservation=0x200040e1478 held=104 additional=507920 num_spill=32 unspillable=0 spillable=1664 share=131072
+DIAG reject consumer=FinalHashAggregateStream[7] id=57 reservation=0x200040e2c78 held=104 additional=507920 num_spill=32 unspillable=0 spillable=1664 share=131072
+DIAG input-refusal-spill consumer_id=33 reservation=0x200040e1478 held=104 groups=8192
+DIAG reject consumer=FinalHashAggregateStream[4] id=38 reservation=0x200040e1a78 held=104 additional=507920 num_spill=32 unspillable=0 spillable=1664 share=131072
+DIAG input-refusal-spill consumer_id=57 reservation=0x200040e2c78 held=104 groups=8192
+DIAG reject consumer=FinalHashAggregateStream[1] id=25 reservation=0x200040e0878 held=104 additional=507920 num_spill=32 unspillable=0 spillable=1664 share=131072
+DIAG input-refusal-spill consumer_id=38 reservation=0x200040e1a78 held=104 groups=8192
+DIAG input-refusal-spill consumer_id=25 reservation=0x200040e0878 held=104 groups=8192
+DIAG reject consumer=FinalHashAggregateStream[0] id=21 reservation=0x200040e0278 held=104 additional=507920 num_spill=32 unspillable=0 spillable=1664 share=131072
+DIAG input-refusal-spill consumer_id=21 reservation=0x200040e0278 held=104 groups=8192
+DIAG reject consumer=FinalHashAggregateStream[2] id=29 reservation=0x200040e0e78 held=104 additional=507920 num_spill=32 unspillable=0 spillable=1664 share=131072
+DIAG input-refusal-spill consumer_id=29 reservation=0x200040e0e78 held=104 groups=8192
+DIAG reject consumer=FinalHashAggregateStream[5] id=49 reservation=0x200040e2078 held=104 additional=507920 num_spill=32 unspillable=0 spillable=1664 share=131072
+DIAG input-refusal-spill consumer_id=49 reservation=0x200040e2078 held=104 groups=8192
+DIAG reject consumer=FinalHashAggregateStream[6] id=53 reservation=0x200040e2678 held=104 additional=507920 num_spill=32 unspillable=0 spillable=1664 share=131072
+DIAG input-refusal-spill consumer_id=53 reservation=0x200040e2678 held=104 groups=8192
+DIAG reject consumer=FinalHashAggregateStream[3] id=33 reservation=0x200040e1478 held=104 additional=507920 num_spill=32 unspillable=0 spillable=1664 share=131072
+DIAG input-refusal-spill consumer_id=33 reservation=0x200040e1478 held=104 groups=8192
+DIAG reject consumer=FinalHashAggregateStream[4] id=38 reservation=0x200040e1a78 held=104 additional=507920 num_spill=32 unspillable=0 spillable=1664 share=131072
+DIAG input-refusal-spill consumer_id=38 reservation=0x200040e1a78 held=104 groups=8192
+DIAG reject consumer=FinalHashAggregateStream[2] id=29 reservation=0x200040e0e78 held=104 additional=507920 num_spill=32 unspillable=0 spillable=1664 share=131072
+DIAG reject consumer=FinalHashAggregateStream[5] id=49 reservation=0x200040e2078 held=104 additional=507920 num_spill=32 unspillable=0 spillable=1664 share=131072
+DIAG input-refusal-spill consumer_id=29 reservation=0x200040e0e78 held=104 groups=8192
+DIAG input-refusal-spill consumer_id=49 reservation=0x200040e2078 held=104 groups=8192
+DIAG reject consumer=FinalHashAggregateStream[7] id=57 reservation=0x200040e2c78 held=104 additional=507920 num_spill=32 unspillable=0 spillable=1664 share=131072
+DIAG input-refusal-spill consumer_id=57 reservation=0x200040e2c78 held=104 groups=8192
+DIAG reject consumer=FinalHashAggregateStream[1] id=25 reservation=0x200040e0878 held=104 additional=507920 num_spill=32 unspillable=0 spillable=1664 share=131072
+DIAG input-refusal-spill consumer_id=25 reservation=0x200040e0878 held=104 groups=8192
+DIAG reject consumer=FinalHashAggregateStream[6] id=53 reservation=0x200040e2678 held=104 additional=507920 num_spill=32 unspillable=0 spillable=1664 share=131072
+DIAG input-refusal-spill consumer_id=53 reservation=0x200040e2678 held=104 groups=8192
+DIAG reject consumer=FinalHashAggregateStream[4] id=38 reservation=0x200040e1a78 held=104 additional=507920 num_spill=32 unspillable=0 spillable=1664 share=131072
+DIAG reject consumer=FinalHashAggregateStream[0] id=21 reservation=0x200040e0278 held=104 additional=507920 num_spill=32 unspillable=0 spillable=1664 share=131072
+DIAG input-refusal-spill consumer_id=38 reservation=0x200040e1a78 held=104 groups=8192
+DIAG input-refusal-spill consumer_id=21 reservation=0x200040e0278 held=104 groups=8192
+DIAG reject consumer=FinalHashAggregateStream[3] id=33 reservation=0x200040e1478 held=104 additional=507920 num_spill=32 unspillable=0 spillable=1664 share=131072
+DIAG input-refusal-spill consumer_id=33 reservation=0x200040e1478 held=104 groups=8192
+DIAG reject consumer=FinalHashAggregateStream[5] id=49 reservation=0x200040e2078 held=104 additional=507920 num_spill=32 unspillable=0 spillable=1664 share=131072
+DIAG reject consumer=FinalHashAggregateStream[7] id=57 reservation=0x200040e2c78 held=104 additional=507920 num_spill=32 unspillable=0 spillable=1664 share=131072
+DIAG input-refusal-spill consumer_id=49 reservation=0x200040e2078 held=104 groups=8192
+DIAG reject consumer=FinalHashAggregateStream[6] id=53 reservation=0x200040e2678 held=104 additional=507920 num_spill=32 unspillable=0 spillable=1664 share=131072
+DIAG input-refusal-spill consumer_id=57 reservation=0x200040e2c78 held=104 groups=8192
+DIAG input-refusal-spill consumer_id=53 reservation=0x200040e2678 held=104 groups=8192
+DIAG reject consumer=FinalHashAggregateStream[2] id=29 reservation=0x200040e0e78 held=104 additional=507920 num_spill=32 unspillable=0 spillable=1664 share=131072
+DIAG input-refusal-spill consumer_id=29 reservation=0x200040e0e78 held=104 groups=8192
+DIAG reject consumer=FinalHashAggregateStream[1] id=25 reservation=0x200040e0878 held=104 additional=507920 num_spill=32 unspillable=0 spillable=1664 share=131072
+DIAG input-refusal-spill consumer_id=25 reservation=0x200040e0878 held=104 groups=8192
+DIAG reject consumer=FinalHashAggregateStream[4] id=38 reservation=0x200040e1a78 held=104 additional=507920 num_spill=32 unspillable=0 spillable=1664 share=131072
+DIAG input-refusal-spill consumer_id=38 reservation=0x200040e1a78 held=104 groups=8192
+DIAG reject consumer=FinalHashAggregateStream[0] id=21 reservation=0x200040e0278 held=104 additional=507920 num_spill=32 unspillable=0 spillable=1664 share=131072
+DIAG reject consumer=FinalHashAggregateStream[5] id=49 reservation=0x200040e2078 held=104 additional=507920 num_spill=32 unspillable=0 spillable=1664 share=131072
+DIAG input-refusal-spill consumer_id=21 reservation=0x200040e0278 held=104 groups=8192
+DIAG input-refusal-spill consumer_id=49 reservation=0x200040e2078 held=104 groups=8192
+DIAG reject consumer=FinalHashAggregateStream[3] id=33 reservation=0x200040e1478 held=104 additional=507920 num_spill=32 unspillable=0 spillable=1664 share=131072
+DIAG input-refusal-spill consumer_id=33 reservation=0x200040e1478 held=104 groups=8192
+DIAG reject consumer=FinalHashAggregateStream[7] id=57 reservation=0x200040e2c78 held=104 additional=507920 num_spill=32 unspillable=0 spillable=1664 share=131072
+DIAG reject consumer=FinalHashAggregateStream[1] id=25 reservation=0x200040e0878 held=104 additional=507920 num_spill=32 unspillable=0 spillable=1664 share=131072
+DIAG input-refusal-spill consumer_id=57 reservation=0x200040e2c78 held=104 groups=8192
+DIAG input-refusal-spill consumer_id=25 reservation=0x200040e0878 held=104 groups=8192
+DIAG reject consumer=FinalHashAggregateStream[5] id=49 reservation=0x200040e2078 held=104 additional=507920 num_spill=32 unspillable=0 spillable=1664 share=131072
+DIAG reject consumer=FinalHashAggregateStream[0] id=21 reservation=0x200040e0278 held=104 additional=507920 num_spill=32 unspillable=0 spillable=1664 share=131072
+DIAG input-refusal-spill consumer_id=49 reservation=0x200040e2078 held=104 groups=8192
+DIAG reject consumer=FinalHashAggregateStream[4] id=38 reservation=0x200040e1a78 held=104 additional=507920 num_spill=32 unspillable=0 spillable=1664 share=131072
+DIAG input-refusal-spill consumer_id=21 reservation=0x200040e0278 held=104 groups=8192
+DIAG input-refusal-spill consumer_id=38 reservation=0x200040e1a78 held=104 groups=8192
+DIAG reject consumer=FinalHashAggregateStream[2] id=29 reservation=0x200040e0e78 held=104 additional=507920 num_spill=32 unspillable=0 spillable=1664 share=131072
+DIAG reject consumer=FinalHashAggregateStream[3] id=33 reservation=0x200040e1478 held=104 additional=507920 num_spill=32 unspillable=0 spillable=1664 share=131072
+DIAG input-refusal-spill consumer_id=29 reservation=0x200040e0e78 held=104 groups=8192
+DIAG input-refusal-spill consumer_id=33 reservation=0x200040e1478 held=104 groups=8192
+DIAG reject consumer=FinalHashAggregateStream[6] id=53 reservation=0x200040e2678 held=104 additional=507920 num_spill=32 unspillable=0 spillable=1664 share=131072
+DIAG input-refusal-spill consumer_id=53 reservation=0x200040e2678 held=104 groups=8192
+DIAG reject consumer=FinalHashAggregateStream[7] id=57 reservation=0x200040e2c78 held=104 additional=507920 num_spill=32 unspillable=0 spillable=1664 share=131072
+DIAG input-refusal-spill consumer_id=57 reservation=0x200040e2c78 held=104 groups=8192
+DIAG reject consumer=FinalHashAggregateStream[4] id=38 reservation=0x200040e1a78 held=104 additional=507920 num_spill=32 unspillable=0 spillable=1664 share=131072
+DIAG input-refusal-spill consumer_id=38 reservation=0x200040e1a78 held=104 groups=8192
+DIAG reject consumer=FinalHashAggregateStream[1] id=25 reservation=0x200040e0878 held=104 additional=507920 num_spill=32 unspillable=0 spillable=1664 share=131072
+DIAG input-refusal-spill consumer_id=25 reservation=0x200040e0878 held=104 groups=8192
+DIAG reject consumer=FinalHashAggregateStream[2] id=29 reservation=0x200040e0e78 held=104 additional=507920 num_spill=32 unspillable=0 spillable=1664 share=131072
+DIAG input-refusal-spill consumer_id=29 reservation=0x200040e0e78 held=104 groups=8192
+DIAG reject consumer=FinalHashAggregateStream[6] id=53 reservation=0x200040e2678 held=104 additional=507920 num_spill=32 unspillable=0 spillable=1664 share=131072
+DIAG reject consumer=FinalHashAggregateStream[3] id=33 reservation=0x200040e1478 held=104 additional=507920 num_spill=32 unspillable=0 spillable=1664 share=131072
+DIAG input-refusal-spill consumer_id=53 reservation=0x200040e2678 held=104 groups=8192
+DIAG input-refusal-spill consumer_id=33 reservation=0x200040e1478 held=104 groups=8192
+DIAG reject consumer=FinalHashAggregateStream[7] id=57 reservation=0x200040e2c78 held=104 additional=507920 num_spill=32 unspillable=0 spillable=1664 share=131072
+DIAG input-refusal-spill consumer_id=57 reservation=0x200040e2c78 held=104 groups=8192
+DIAG reject consumer=FinalHashAggregateStream[4] id=38 reservation=0x200040e1a78 held=104 additional=507920 num_spill=32 unspillable=0 spillable=1664 share=131072
+DIAG reject consumer=FinalHashAggregateStream[1] id=25 reservation=0x200040e0878 held=104 additional=507920 num_spill=32 unspillable=0 spillable=1664 share=131072
+DIAG input-refusal-spill consumer_id=38 reservation=0x200040e1a78 held=104 groups=8192
+DIAG input-refusal-spill consumer_id=25 reservation=0x200040e0878 held=104 groups=8192
+DIAG reject consumer=FinalHashAggregateStream[6] id=53 reservation=0x200040e2678 held=104 additional=507920 num_spill=32 unspillable=0 spillable=1664 share=131072
+DIAG reject consumer=FinalHashAggregateStream[5] id=49 reservation=0x200040e2078 held=104 additional=507920 num_spill=32 unspillable=0 spillable=1664 share=131072
+DIAG input-refusal-spill consumer_id=53 reservation=0x200040e2678 held=104 groups=8192
+DIAG reject consumer=FinalHashAggregateStream[2] id=29 reservation=0x200040e0e78 held=104 additional=507920 num_spill=32 unspillable=0 spillable=1664 share=131072
+DIAG input-refusal-spill consumer_id=49 reservation=0x200040e2078 held=104 groups=8192
+DIAG reject consumer=FinalHashAggregateStream[3] id=33 reservation=0x200040e1478 held=104 additional=507920 num_spill=32 unspillable=0 spillable=1664 share=131072
+DIAG input-refusal-spill consumer_id=29 reservation=0x200040e0e78 held=104 groups=8192
+DIAG input-refusal-spill consumer_id=33 reservation=0x200040e1478 held=104 groups=8192
+DIAG reject consumer=FinalHashAggregateStream[7] id=57 reservation=0x200040e2c78 held=104 additional=507920 num_spill=32 unspillable=0 spillable=1664 share=131072
+DIAG input-refusal-spill consumer_id=57 reservation=0x200040e2c78 held=104 groups=8192
+DIAG reject consumer=FinalHashAggregateStream[0] id=21 reservation=0x200040e0278 held=104 additional=507920 num_spill=32 unspillable=0 spillable=1664 share=131072
+DIAG reject consumer=FinalHashAggregateStream[1] id=25 reservation=0x200040e0878 held=104 additional=507920 num_spill=32 unspillable=0 spillable=1664 share=131072
+DIAG input-refusal-spill consumer_id=21 reservation=0x200040e0278 held=104 groups=8192
+DIAG reject consumer=FinalHashAggregateStream[4] id=38 reservation=0x200040e1a78 held=104 additional=507920 num_spill=32 unspillable=0 spillable=1664 share=131072
+DIAG input-refusal-spill consumer_id=25 reservation=0x200040e0878 held=104 groups=8192
+DIAG input-refusal-spill consumer_id=38 reservation=0x200040e1a78 held=104 groups=8192
+DIAG reject consumer=FinalHashAggregateStream[6] id=53 reservation=0x200040e2678 held=104 additional=507920 num_spill=32 unspillable=0 spillable=1664 share=131072
+DIAG input-refusal-spill consumer_id=53 reservation=0x200040e2678 held=104 groups=8192
+DIAG reject consumer=FinalHashAggregateStream[5] id=49 reservation=0x200040e2078 held=104 additional=507920 num_spill=32 unspillable=0 spillable=1664 share=131072
+DIAG reject consumer=FinalHashAggregateStream[3] id=33 reservation=0x200040e1478 held=104 additional=507920 num_spill=32 unspillable=0 spillable=1664 share=131072
+DIAG input-refusal-spill consumer_id=49 reservation=0x200040e2078 held=104 groups=8192
+DIAG input-refusal-spill consumer_id=33 reservation=0x200040e1478 held=104 groups=8192
+DIAG reject consumer=FinalHashAggregateStream[0] id=21 reservation=0x200040e0278 held=104 additional=507920 num_spill=32 unspillable=0 spillable=1664 share=131072
+DIAG reject consumer=FinalHashAggregateStream[2] id=29 reservation=0x200040e0e78 held=104 additional=507920 num_spill=32 unspillable=0 spillable=1664 share=131072
+DIAG input-refusal-spill consumer_id=21 reservation=0x200040e0278 held=104 groups=8192
+DIAG input-refusal-spill consumer_id=29 reservation=0x200040e0e78 held=104 groups=8192
+DIAG reject consumer=FinalHashAggregateStream[7] id=57 reservation=0x200040e2c78 held=104 additional=507920 num_spill=32 unspillable=0 spillable=1664 share=131072
+DIAG input-refusal-spill consumer_id=57 reservation=0x200040e2c78 held=104 groups=8192
+DIAG reject consumer=FinalHashAggregateStream[4] id=38 reservation=0x200040e1a78 held=104 additional=507920 num_spill=32 unspillable=0 spillable=1664 share=131072
+DIAG input-refusal-spill consumer_id=38 reservation=0x200040e1a78 held=104 groups=8192
+DIAG reject consumer=FinalHashAggregateStream[6] id=53 reservation=0x200040e2678 held=104 additional=507920 num_spill=32 unspillable=0 spillable=1664 share=131072
+DIAG reject consumer=FinalHashAggregateStream[1] id=25 reservation=0x200040e0878 held=104 additional=507920 num_spill=32 unspillable=0 spillable=1664 share=131072
+DIAG input-refusal-spill consumer_id=53 reservation=0x200040e2678 held=104 groups=8192
+DIAG input-refusal-spill consumer_id=25 reservation=0x200040e0878 held=104 groups=8192
+DIAG reject consumer=FinalHashAggregateStream[3] id=33 reservation=0x200040e1478 held=104 additional=507920 num_spill=32 unspillable=0 spillable=1664 share=131072
+DIAG reject consumer=FinalHashAggregateStream[5] id=49 reservation=0x200040e2078 held=104 additional=507920 num_spill=32 unspillable=0 spillable=1664 share=131072
+DIAG input-refusal-spill consumer_id=33 reservation=0x200040e1478 held=104 groups=8192
+DIAG input-refusal-spill consumer_id=49 reservation=0x200040e2078 held=104 groups=8192
+DIAG reject consumer=FinalHashAggregateStream[0] id=21 reservation=0x200040e0278 held=104 additional=507920 num_spill=32 unspillable=0 spillable=1664 share=131072
+DIAG reject consumer=FinalHashAggregateStream[2] id=29 reservation=0x200040e0e78 held=104 additional=507920 num_spill=32 unspillable=0 spillable=1664 share=131072
+DIAG input-refusal-spill consumer_id=21 reservation=0x200040e0278 held=104 groups=8192
+DIAG input-refusal-spill consumer_id=29 reservation=0x200040e0e78 held=104 groups=8192
+DIAG reject consumer=FinalHashAggregateStream[6] id=53 reservation=0x200040e2678 held=104 additional=507920 num_spill=32 unspillable=0 spillable=1664 share=131072
+DIAG input-refusal-spill consumer_id=53 reservation=0x200040e2678 held=104 groups=8192
+DIAG reject consumer=FinalHashAggregateStream[3] id=33 reservation=0x200040e1478 held=104 additional=507920 num_spill=32 unspillable=0 spillable=1664 share=131072
+DIAG reject consumer=FinalHashAggregateStream[7] id=57 reservation=0x200040e2c78 held=104 additional=507920 num_spill=32 unspillable=0 spillable=1664 share=131072
+DIAG input-refusal-spill consumer_id=33 reservation=0x200040e1478 held=104 groups=8192
+DIAG reject consumer=FinalHashAggregateStream[4] id=38 reservation=0x200040e1a78 held=104 additional=507920 num_spill=32 unspillable=0 spillable=1664 share=131072
+DIAG input-refusal-spill consumer_id=57 reservation=0x200040e2c78 held=104 groups=8192
+DIAG reject consumer=FinalHashAggregateStream[1] id=25 reservation=0x200040e0878 held=104 additional=507920 num_spill=32 unspillable=0 spillable=1664 share=131072
+DIAG input-refusal-spill consumer_id=38 reservation=0x200040e1a78 held=104 groups=8192
+DIAG input-refusal-spill consumer_id=25 reservation=0x200040e0878 held=104 groups=8192
+DIAG reject consumer=FinalHashAggregateStream[5] id=49 reservation=0x200040e2078 held=104 additional=507920 num_spill=32 unspillable=0 spillable=1664 share=131072
+DIAG input-refusal-spill consumer_id=49 reservation=0x200040e2078 held=104 groups=8192
+DIAG reject consumer=FinalHashAggregateStream[2] id=29 reservation=0x200040e0e78 held=104 additional=507920 num_spill=32 unspillable=0 spillable=1664 share=131072
+DIAG reject consumer=FinalHashAggregateStream[0] id=21 reservation=0x200040e0278 held=104 additional=507920 num_spill=32 unspillable=0 spillable=1664 share=131072
+DIAG input-refusal-spill consumer_id=29 reservation=0x200040e0e78 held=104 groups=8192
+DIAG input-refusal-spill consumer_id=21 reservation=0x200040e0278 held=104 groups=8192
+DIAG reject consumer=FinalHashAggregateStream[6] id=53 reservation=0x200040e2678 held=104 additional=507920 num_spill=32 unspillable=0 spillable=1664 share=131072
+DIAG input-refusal-spill consumer_id=53 reservation=0x200040e2678 held=104 groups=8192
+DIAG reject consumer=FinalHashAggregateStream[3] id=33 reservation=0x200040e1478 held=104 additional=507920 num_spill=32 unspillable=0 spillable=1664 share=131072
+DIAG input-refusal-spill consumer_id=33 reservation=0x200040e1478 held=104 groups=8192
+DIAG reject consumer=FinalHashAggregateStream[5] id=49 reservation=0x200040e2078 held=104 additional=507920 num_spill=32 unspillable=0 spillable=1664 share=131072
+DIAG reject consumer=FinalHashAggregateStream[4] id=38 reservation=0x200040e1a78 held=104 additional=507920 num_spill=32 unspillable=0 spillable=1664 share=131072
+DIAG input-refusal-spill consumer_id=49 reservation=0x200040e2078 held=104 groups=8192
+DIAG input-refusal-spill consumer_id=38 reservation=0x200040e1a78 held=104 groups=8192
+DIAG reject consumer=FinalHashAggregateStream[1] id=25 reservation=0x200040e0878 held=104 additional=507920 num_spill=32 unspillable=0 spillable=1664 share=131072
+DIAG input-refusal-spill consumer_id=25 reservation=0x200040e0878 held=104 groups=8192
+DIAG reject consumer=FinalHashAggregateStream[7] id=57 reservation=0x200040e2c78 held=104 additional=507920 num_spill=32 unspillable=0 spillable=1664 share=131072
+DIAG reject consumer=FinalHashAggregateStream[2] id=29 reservation=0x200040e0e78 held=104 additional=507920 num_spill=32 unspillable=0 spillable=1664 share=131072
+DIAG input-refusal-spill consumer_id=57 reservation=0x200040e2c78 held=104 groups=8192
+DIAG input-refusal-spill consumer_id=29 reservation=0x200040e0e78 held=104 groups=8192
+DIAG reject consumer=FinalHashAggregateStream[0] id=21 reservation=0x200040e0278 held=104 additional=507920 num_spill=32 unspillable=0 spillable=1664 share=131072
+DIAG input-refusal-spill consumer_id=21 reservation=0x200040e0278 held=104 groups=8192
+DIAG reject consumer=FinalHashAggregateStream[6] id=53 reservation=0x200040e2678 held=104 additional=507920 num_spill=32 unspillable=0 spillable=1664 share=131072
+DIAG input-refusal-spill consumer_id=53 reservation=0x200040e2678 held=104 groups=8192
+DIAG reject consumer=FinalHashAggregateStream[5] id=49 reservation=0x200040e2078 held=104 additional=507920 num_spill=32 unspillable=0 spillable=1664 share=131072
+DIAG input-refusal-spill consumer_id=49 reservation=0x200040e2078 held=104 groups=8192
+DIAG reject consumer=FinalHashAggregateStream[3] id=33 reservation=0x200040e1478 held=104 additional=507920 num_spill=32 unspillable=0 spillable=1664 share=131072
+DIAG input-refusal-spill consumer_id=33 reservation=0x200040e1478 held=104 groups=8192
+DIAG reject consumer=FinalHashAggregateStream[1] id=25 reservation=0x200040e0878 held=104 additional=507920 num_spill=32 unspillable=0 spillable=1664 share=131072
+DIAG input-refusal-spill consumer_id=25 reservation=0x200040e0878 held=104 groups=8192
+DIAG reject consumer=FinalHashAggregateStream[2] id=29 reservation=0x200040e0e78 held=104 additional=507920 num_spill=32 unspillable=0 spillable=1664 share=131072
+DIAG reject consumer=FinalHashAggregateStream[7] id=57 reservation=0x200040e2c78 held=104 additional=507920 num_spill=32 unspillable=0 spillable=1664 share=131072
+DIAG input-refusal-spill consumer_id=29 reservation=0x200040e0e78 held=104 groups=8192
+DIAG input-refusal-spill consumer_id=57 reservation=0x200040e2c78 held=104 groups=8192
+DIAG reject consumer=FinalHashAggregateStream[4] id=38 reservation=0x200040e1a78 held=104 additional=507920 num_spill=32 unspillable=0 spillable=1664 share=131072
+DIAG reject consumer=FinalHashAggregateStream[0] id=21 reservation=0x200040e0278 held=104 additional=507920 num_spill=32 unspillable=0 spillable=1664 share=131072
+DIAG input-refusal-spill consumer_id=38 reservation=0x200040e1a78 held=104 groups=8192
+DIAG reject consumer=FinalHashAggregateStream[6] id=53 reservation=0x200040e2678 held=104 additional=507920 num_spill=32 unspillable=0 spillable=1664 share=131072
+DIAG input-refusal-spill consumer_id=21 reservation=0x200040e0278 held=104 groups=8192
+DIAG reject consumer=FinalHashAggregateStream[5] id=49 reservation=0x200040e2078 held=104 additional=507920 num_spill=32 unspillable=0 spillable=1664 share=131072
+DIAG input-refusal-spill consumer_id=53 reservation=0x200040e2678 held=104 groups=8192
+DIAG input-refusal-spill consumer_id=49 reservation=0x200040e2078 held=104 groups=8192
+DIAG reject consumer=FinalHashAggregateStream[3] id=33 reservation=0x200040e1478 held=104 additional=507920 num_spill=32 unspillable=0 spillable=1664 share=131072
+DIAG input-refusal-spill consumer_id=33 reservation=0x200040e1478 held=104 groups=8192
+DIAG reject consumer=FinalHashAggregateStream[1] id=25 reservation=0x200040e0878 held=104 additional=507920 num_spill=32 unspillable=0 spillable=1664 share=131072
+DIAG input-refusal-spill consumer_id=25 reservation=0x200040e0878 held=104 groups=8192
+DIAG reject consumer=FinalHashAggregateStream[2] id=29 reservation=0x200040e0e78 held=104 additional=507920 num_spill=32 unspillable=0 spillable=1664 share=131072
+DIAG reject consumer=FinalHashAggregateStream[4] id=38 reservation=0x200040e1a78 held=104 additional=507920 num_spill=32 unspillable=0 spillable=1664 share=131072
+DIAG reject consumer=FinalHashAggregateStream[0] id=21 reservation=0x200040e0278 held=104 additional=507920 num_spill=32 unspillable=0 spillable=1664 share=131072
+DIAG input-refusal-spill consumer_id=29 reservation=0x200040e0e78 held=104 groups=8192
+DIAG input-refusal-spill consumer_id=38 reservation=0x200040e1a78 held=104 groups=8192
+DIAG input-refusal-spill consumer_id=21 reservation=0x200040e0278 held=104 groups=8192
+DIAG reject consumer=FinalHashAggregateStream[7] id=57 reservation=0x200040e2c78 held=104 additional=507920 num_spill=32 unspillable=0 spillable=1664 share=131072
+DIAG reject consumer=FinalHashAggregateStream[6] id=53 reservation=0x200040e2678 held=104 additional=507920 num_spill=32 unspillable=0 spillable=1664 share=131072
+DIAG input-refusal-spill consumer_id=57 reservation=0x200040e2c78 held=104 groups=8192
+DIAG input-refusal-spill consumer_id=53 reservation=0x200040e2678 held=104 groups=8192
+DIAG reject consumer=FinalHashAggregateStream[5] id=49 reservation=0x200040e2078 held=104 additional=507920 num_spill=32 unspillable=0 spillable=1664 share=131072
+DIAG input-refusal-spill consumer_id=49 reservation=0x200040e2078 held=104 groups=8192
+DIAG reject consumer=FinalHashAggregateStream[3] id=33 reservation=0x200040e1478 held=104 additional=507920 num_spill=32 unspillable=0 spillable=1664 share=131072
+DIAG input-refusal-spill consumer_id=33 reservation=0x200040e1478 held=104 groups=8192
+DIAG reject consumer=FinalHashAggregateStream[2] id=29 reservation=0x200040e0e78 held=104 additional=507920 num_spill=32 unspillable=0 spillable=1664 share=131072
+DIAG input-refusal-spill consumer_id=29 reservation=0x200040e0e78 held=104 groups=8192
+DIAG reject consumer=FinalHashAggregateStream[1] id=25 reservation=0x200040e0878 held=104 additional=507920 num_spill=32 unspillable=0 spillable=1664 share=131072
+DIAG input-refusal-spill consumer_id=25 reservation=0x200040e0878 held=104 groups=8192
+DIAG reject consumer=FinalHashAggregateStream[6] id=53 reservation=0x200040e2678 held=104 additional=507920 num_spill=32 unspillable=0 spillable=1664 share=131072
+DIAG reject consumer=FinalHashAggregateStream[4] id=38 reservation=0x200040e1a78 held=104 additional=507920 num_spill=32 unspillable=0 spillable=1664 share=131072
+DIAG input-refusal-spill consumer_id=53 reservation=0x200040e2678 held=104 groups=8192
+DIAG reject consumer=FinalHashAggregateStream[7] id=57 reservation=0x200040e2c78 held=104 additional=507920 num_spill=32 unspillable=0 spillable=1664 share=131072
+DIAG input-refusal-spill consumer_id=38 reservation=0x200040e1a78 held=104 groups=8192
+DIAG reject consumer=FinalHashAggregateStream[0] id=21 reservation=0x200040e0278 held=104 additional=507920 num_spill=32 unspillable=0 spillable=1664 share=131072
+DIAG input-refusal-spill consumer_id=57 reservation=0x200040e2c78 held=104 groups=8192
+DIAG input-refusal-spill consumer_id=21 reservation=0x200040e0278 held=104 groups=8192
+DIAG reject consumer=FinalHashAggregateStream[5] id=49 reservation=0x200040e2078 held=104 additional=507920 num_spill=32 unspillable=0 spillable=1664 share=131072
+DIAG input-refusal-spill consumer_id=49 reservation=0x200040e2078 held=104 groups=8192
+DIAG reject consumer=FinalHashAggregateStream[3] id=33 reservation=0x200040e1478 held=104 additional=507920 num_spill=32 unspillable=0 spillable=1664 share=131072
+DIAG input-refusal-spill consumer_id=33 reservation=0x200040e1478 held=104 groups=8192
+DIAG reject consumer=FinalHashAggregateStream[2] id=29 reservation=0x200040e0e78 held=104 additional=507920 num_spill=32 unspillable=0 spillable=1664 share=131072
+DIAG input-refusal-spill consumer_id=29 reservation=0x200040e0e78 held=104 groups=8192
+DIAG reject consumer=FinalHashAggregateStream[1] id=25 reservation=0x200040e0878 held=104 additional=507920 num_spill=32 unspillable=0 spillable=1664 share=131072
+DIAG reject consumer=FinalHashAggregateStream[6] id=53 reservation=0x200040e2678 held=104 additional=507920 num_spill=32 unspillable=0 spillable=1664 share=131072
+DIAG reject consumer=FinalHashAggregateStream[4] id=38 reservation=0x200040e1a78 held=104 additional=507920 num_spill=32 unspillable=0 spillable=1664 share=131072
+DIAG input-refusal-spill consumer_id=53 reservation=0x200040e2678 held=104 groups=8192
+DIAG input-refusal-spill consumer_id=38 reservation=0x200040e1a78 held=104 groups=8192
+DIAG input-refusal-spill consumer_id=25 reservation=0x200040e0878 held=104 groups=8192
+DIAG reject consumer=FinalHashAggregateStream[7] id=57 reservation=0x200040e2c78 held=104 additional=507920 num_spill=32 unspillable=0 spillable=1664 share=131072
+DIAG input-refusal-spill consumer_id=57 reservation=0x200040e2c78 held=104 groups=8192
+DIAG reject consumer=FinalHashAggregateStream[0] id=21 reservation=0x200040e0278 held=104 additional=507920 num_spill=32 unspillable=0 spillable=1664 share=131072
+DIAG input-refusal-spill consumer_id=21 reservation=0x200040e0278 held=104 groups=8192
+DIAG reject consumer=FinalHashAggregateStream[3] id=33 reservation=0x200040e1478 held=104 additional=507920 num_spill=32 unspillable=0 spillable=1664 share=131072
+DIAG reject consumer=FinalHashAggregateStream[5] id=49 reservation=0x200040e2078 held=104 additional=507920 num_spill=32 unspillable=0 spillable=1664 share=131072
+DIAG input-refusal-spill consumer_id=33 reservation=0x200040e1478 held=104 groups=8192
+DIAG reject consumer=FinalHashAggregateStream[2] id=29 reservation=0x200040e0e78 held=104 additional=507920 num_spill=32 unspillable=0 spillable=1664 share=131072
+DIAG input-refusal-spill consumer_id=49 reservation=0x200040e2078 held=104 groups=8192
+DIAG input-refusal-spill consumer_id=29 reservation=0x200040e0e78 held=104 groups=8192
+DIAG reject consumer=FinalHashAggregateStream[1] id=25 reservation=0x200040e0878 held=104 additional=507920 num_spill=32 unspillable=0 spillable=1664 share=131072
+DIAG input-refusal-spill consumer_id=25 reservation=0x200040e0878 held=104 groups=8192
+DIAG reject consumer=FinalHashAggregateStream[7] id=57 reservation=0x200040e2c78 held=104 additional=507920 num_spill=32 unspillable=0 spillable=1664 share=131072
+DIAG reject consumer=FinalHashAggregateStream[6] id=53 reservation=0x200040e2678 held=104 additional=507920 num_spill=32 unspillable=0 spillable=1664 share=131072
+DIAG input-refusal-spill consumer_id=57 reservation=0x200040e2c78 held=104 groups=8192
+DIAG reject consumer=FinalHashAggregateStream[0] id=21 reservation=0x200040e0278 held=104 additional=507920 num_spill=32 unspillable=0 spillable=1664 share=131072
+DIAG input-refusal-spill consumer_id=53 reservation=0x200040e2678 held=104 groups=8192
+DIAG input-refusal-spill consumer_id=21 reservation=0x200040e0278 held=104 groups=8192
+DIAG reject consumer=FinalHashAggregateStream[4] id=38 reservation=0x200040e1a78 held=104 additional=507920 num_spill=32 unspillable=0 spillable=1664 share=131072
+DIAG input-refusal-spill consumer_id=38 reservation=0x200040e1a78 held=104 groups=8192
+DIAG reject consumer=FinalHashAggregateStream[5] id=49 reservation=0x200040e2078 held=104 additional=507920 num_spill=32 unspillable=0 spillable=1664 share=131072
+DIAG input-refusal-spill consumer_id=49 reservation=0x200040e2078 held=104 groups=8192
+DIAG reject consumer=FinalHashAggregateStream[3] id=33 reservation=0x200040e1478 held=104 additional=507920 num_spill=32 unspillable=0 spillable=1664 share=131072
+DIAG input-refusal-spill consumer_id=33 reservation=0x200040e1478 held=104 groups=8192
+DIAG reject consumer=FinalHashAggregateStream[1] id=25 reservation=0x200040e0878 held=104 additional=507920 num_spill=32 unspillable=0 spillable=1664 share=131072
+DIAG input-refusal-spill consumer_id=25 reservation=0x200040e0878 held=104 groups=8192
+DIAG reject consumer=FinalHashAggregateStream[2] id=29 reservation=0x200040e0e78 held=104 additional=507920 num_spill=32 unspillable=0 spillable=1664 share=131072
+DIAG input-refusal-spill consumer_id=29 reservation=0x200040e0e78 held=104 groups=8192
+DIAG reject consumer=FinalHashAggregateStream[7] id=57 reservation=0x200040e2c78 held=104 additional=507920 num_spill=32 unspillable=0 spillable=1664 share=131072
+DIAG reject consumer=FinalHashAggregateStream[0] id=21 reservation=0x200040e0278 held=104 additional=507920 num_spill=32 unspillable=0 spillable=1664 share=131072
+DIAG input-refusal-spill consumer_id=57 reservation=0x200040e2c78 held=104 groups=8192
+DIAG input-refusal-spill consumer_id=21 reservation=0x200040e0278 held=104 groups=8192
+DIAG reject consumer=FinalHashAggregateStream[6] id=53 reservation=0x200040e2678 held=104 additional=507920 num_spill=32 unspillable=0 spillable=1664 share=131072
+DIAG input-refusal-spill consumer_id=53 reservation=0x200040e2678 held=104 groups=8192
+DIAG reject consumer=FinalHashAggregateStream[3] id=33 reservation=0x200040e1478 held=104 additional=507920 num_spill=32 unspillable=0 spillable=1664 share=131072
+DIAG input-refusal-spill consumer_id=33 reservation=0x200040e1478 held=104 groups=8192
+DIAG reject consumer=FinalHashAggregateStream[4] id=38 reservation=0x200040e1a78 held=104 additional=507920 num_spill=32 unspillable=0 spillable=1664 share=131072
+DIAG input-refusal-spill consumer_id=38 reservation=0x200040e1a78 held=104 groups=8192
+DIAG reject consumer=FinalHashAggregateStream[5] id=49 reservation=0x200040e2078 held=104 additional=507920 num_spill=32 unspillable=0 spillable=1664 share=131072
+DIAG reject consumer=FinalHashAggregateStream[2] id=29 reservation=0x200040e0e78 held=104 additional=507920 num_spill=32 unspillable=0 spillable=1664 share=131072
+DIAG input-refusal-spill consumer_id=49 reservation=0x200040e2078 held=104 groups=8192
+DIAG input-refusal-spill consumer_id=29 reservation=0x200040e0e78 held=104 groups=8192
+DIAG reject consumer=FinalHashAggregateStream[7] id=57 reservation=0x200040e2c78 held=104 additional=507920 num_spill=32 unspillable=0 spillable=1664 share=131072
+DIAG input-refusal-spill consumer_id=57 reservation=0x200040e2c78 held=104 groups=8192
+DIAG reject consumer=FinalHashAggregateStream[0] id=21 reservation=0x200040e0278 held=104 additional=507920 num_spill=32 unspillable=0 spillable=1664 share=131072
+DIAG input-refusal-spill consumer_id=21 reservation=0x200040e0278 held=104 groups=8192
+DIAG reject consumer=FinalHashAggregateStream[3] id=33 reservation=0x200040e1478 held=104 additional=507920 num_spill=32 unspillable=0 spillable=1664 share=131072
+DIAG input-refusal-spill consumer_id=33 reservation=0x200040e1478 held=104 groups=8192
+DIAG reject consumer=FinalHashAggregateStream[1] id=25 reservation=0x200040e0878 held=104 additional=507920 num_spill=32 unspillable=0 spillable=1664 share=131072
+DIAG reject consumer=FinalHashAggregateStream[6] id=53 reservation=0x200040e2678 held=104 additional=507920 num_spill=32 unspillable=0 spillable=1664 share=131072
+DIAG input-refusal-spill consumer_id=25 reservation=0x200040e0878 held=104 groups=8192
+DIAG reject consumer=FinalHashAggregateStream[2] id=29 reservation=0x200040e0e78 held=104 additional=507920 num_spill=32 unspillable=0 spillable=1664 share=131072
+DIAG input-refusal-spill consumer_id=53 reservation=0x200040e2678 held=104 groups=8192
+DIAG reject consumer=FinalHashAggregateStream[4] id=38 reservation=0x200040e1a78 held=104 additional=507920 num_spill=32 unspillable=0 spillable=1664 share=131072
+DIAG input-refusal-spill consumer_id=29 reservation=0x200040e0e78 held=104 groups=8192
+DIAG input-refusal-spill consumer_id=38 reservation=0x200040e1a78 held=104 groups=8192
+DIAG reject consumer=FinalHashAggregateStream[5] id=49 reservation=0x200040e2078 held=104 additional=507920 num_spill=32 unspillable=0 spillable=1664 share=131072
+DIAG input-refusal-spill consumer_id=49 reservation=0x200040e2078 held=104 groups=8192
+DIAG reject consumer=FinalHashAggregateStream[7] id=57 reservation=0x200040e2c78 held=104 additional=507920 num_spill=32 unspillable=0 spillable=1664 share=131072
+DIAG input-refusal-spill consumer_id=57 reservation=0x200040e2c78 held=104 groups=8192
+DIAG reject consumer=FinalHashAggregateStream[1] id=25 reservation=0x200040e0878 held=104 additional=507920 num_spill=32 unspillable=0 spillable=1664 share=131072
+DIAG reject consumer=FinalHashAggregateStream[4] id=38 reservation=0x200040e1a78 held=104 additional=507920 num_spill=32 unspillable=0 spillable=1664 share=131072
+DIAG input-refusal-spill consumer_id=25 reservation=0x200040e0878 held=104 groups=8192
+DIAG input-refusal-spill consumer_id=38 reservation=0x200040e1a78 held=104 groups=8192
+DIAG reject consumer=FinalHashAggregateStream[0] id=21 reservation=0x200040e0278 held=104 additional=507920 num_spill=32 unspillable=0 spillable=1664 share=131072
+DIAG reject consumer=FinalHashAggregateStream[3] id=33 reservation=0x200040e1478 held=104 additional=507920 num_spill=32 unspillable=0 spillable=1664 share=131072
+DIAG input-refusal-spill consumer_id=21 reservation=0x200040e0278 held=104 groups=8192
+DIAG input-refusal-spill consumer_id=33 reservation=0x200040e1478 held=104 groups=8192
+DIAG reject consumer=FinalHashAggregateStream[2] id=29 reservation=0x200040e0e78 held=104 additional=507920 num_spill=32 unspillable=0 spillable=1664 share=131072
+DIAG reject consumer=FinalHashAggregateStream[6] id=53 reservation=0x200040e2678 held=104 additional=507920 num_spill=32 unspillable=0 spillable=1664 share=131072
+DIAG input-refusal-spill consumer_id=29 reservation=0x200040e0e78 held=104 groups=8192
+DIAG input-refusal-spill consumer_id=53 reservation=0x200040e2678 held=104 groups=8192
+DIAG reject consumer=FinalHashAggregateStream[7] id=57 reservation=0x200040e2c78 held=104 additional=507920 num_spill=32 unspillable=0 spillable=1664 share=131072
+DIAG input-refusal-spill consumer_id=57 reservation=0x200040e2c78 held=104 groups=8192
+DIAG reject consumer=FinalHashAggregateStream[5] id=49 reservation=0x200040e2078 held=104 additional=507920 num_spill=32 unspillable=0 spillable=1664 share=131072
+DIAG input-refusal-spill consumer_id=49 reservation=0x200040e2078 held=104 groups=8192
+DIAG reject consumer=FinalHashAggregateStream[1] id=25 reservation=0x200040e0878 held=104 additional=507920 num_spill=32 unspillable=0 spillable=1664 share=131072
+DIAG input-refusal-spill consumer_id=25 reservation=0x200040e0878 held=104 groups=8192
+DIAG reject consumer=FinalHashAggregateStream[4] id=38 reservation=0x200040e1a78 held=104 additional=507920 num_spill=32 unspillable=0 spillable=1664 share=131072
+DIAG input-refusal-spill consumer_id=38 reservation=0x200040e1a78 held=104 groups=8192
+DIAG reject consumer=FinalHashAggregateStream[6] id=53 reservation=0x200040e2678 held=104 additional=507920 num_spill=32 unspillable=0 spillable=1664 share=131072
+DIAG reject consumer=FinalHashAggregateStream[0] id=21 reservation=0x200040e0278 held=104 additional=507920 num_spill=32 unspillable=0 spillable=1664 share=131072
+DIAG input-refusal-spill consumer_id=53 reservation=0x200040e2678 held=104 groups=8192
+DIAG reject consumer=FinalHashAggregateStream[2] id=29 reservation=0x200040e0e78 held=104 additional=507920 num_spill=32 unspillable=0 spillable=1664 share=131072
+DIAG input-refusal-spill consumer_id=21 reservation=0x200040e0278 held=104 groups=8192
+DIAG reject consumer=FinalHashAggregateStream[3] id=33 reservation=0x200040e1478 held=104 additional=507920 num_spill=32 unspillable=0 spillable=1664 share=131072
+DIAG input-refusal-spill consumer_id=29 reservation=0x200040e0e78 held=104 groups=8192
+DIAG input-refusal-spill consumer_id=33 reservation=0x200040e1478 held=104 groups=8192
+DIAG reject consumer=FinalHashAggregateStream[7] id=57 reservation=0x200040e2c78 held=104 additional=507920 num_spill=32 unspillable=0 spillable=1664 share=131072
+DIAG input-refusal-spill consumer_id=57 reservation=0x200040e2c78 held=104 groups=8192
+DIAG reject consumer=FinalHashAggregateStream[1] id=25 reservation=0x200040e0878 held=104 additional=507920 num_spill=32 unspillable=0 spillable=1664 share=131072
+DIAG input-refusal-spill consumer_id=25 reservation=0x200040e0878 held=104 groups=8192
+DIAG reject consumer=FinalHashAggregateStream[5] id=49 reservation=0x200040e2078 held=104 additional=507920 num_spill=32 unspillable=0 spillable=1664 share=131072
+DIAG reject consumer=FinalHashAggregateStream[4] id=38 reservation=0x200040e1a78 held=104 additional=507920 num_spill=32 unspillable=0 spillable=1664 share=131072
+DIAG input-refusal-spill consumer_id=49 reservation=0x200040e2078 held=104 groups=8192
+DIAG input-refusal-spill consumer_id=38 reservation=0x200040e1a78 held=104 groups=8192
+DIAG reject consumer=FinalHashAggregateStream[6] id=53 reservation=0x200040e2678 held=104 additional=507920 num_spill=32 unspillable=0 spillable=1664 share=131072
+DIAG input-refusal-spill consumer_id=53 reservation=0x200040e2678 held=104 groups=8192
+DIAG reject consumer=FinalHashAggregateStream[0] id=21 reservation=0x200040e0278 held=104 additional=507920 num_spill=32 unspillable=0 spillable=1664 share=131072
+DIAG reject consumer=FinalHashAggregateStream[2] id=29 reservation=0x200040e0e78 held=104 additional=507920 num_spill=32 unspillable=0 spillable=1664 share=131072
+DIAG input-refusal-spill consumer_id=21 reservation=0x200040e0278 held=104 groups=8192
+DIAG reject consumer=FinalHashAggregateStream[3] id=33 reservation=0x200040e1478 held=104 additional=507920 num_spill=32 unspillable=0 spillable=1664 share=131072
+DIAG input-refusal-spill consumer_id=29 reservation=0x200040e0e78 held=104 groups=8192
+DIAG reject consumer=FinalHashAggregateStream[7] id=57 reservation=0x200040e2c78 held=104 additional=507920 num_spill=32 unspillable=0 spillable=1664 share=131072
+DIAG input-refusal-spill consumer_id=33 reservation=0x200040e1478 held=104 groups=8192
+DIAG input-refusal-spill consumer_id=57 reservation=0x200040e2c78 held=104 groups=8192
+DIAG reject consumer=FinalHashAggregateStream[1] id=25 reservation=0x200040e0878 held=104 additional=507920 num_spill=32 unspillable=0 spillable=1664 share=131072
+DIAG reject consumer=FinalHashAggregateStream[5] id=49 reservation=0x200040e2078 held=104 additional=507920 num_spill=32 unspillable=0 spillable=1664 share=131072
+DIAG input-refusal-spill consumer_id=49 reservation=0x200040e2078 held=104 groups=8192
+DIAG reject consumer=FinalHashAggregateStream[6] id=53 reservation=0x200040e2678 held=104 additional=507920 num_spill=32 unspillable=0 spillable=1664 share=131072
+DIAG reject consumer=FinalHashAggregateStream[4] id=38 reservation=0x200040e1a78 held=104 additional=507920 num_spill=32 unspillable=0 spillable=1664 share=131072
+DIAG input-refusal-spill consumer_id=53 reservation=0x200040e2678 held=104 groups=8192
+DIAG input-refusal-spill consumer_id=38 reservation=0x200040e1a78 held=104 groups=8192
+DIAG input-refusal-spill consumer_id=25 reservation=0x200040e0878 held=104 groups=8192
+DIAG reject consumer=FinalHashAggregateStream[0] id=21 reservation=0x200040e0278 held=104 additional=507920 num_spill=32 unspillable=0 spillable=1664 share=131072
+DIAG input-refusal-spill consumer_id=21 reservation=0x200040e0278 held=104 groups=8192
+DIAG reject consumer=FinalHashAggregateStream[5] id=49 reservation=0x200040e2078 held=104 additional=507920 num_spill=31 unspillable=0 spillable=1560 share=135300
+DIAG input-refusal-spill consumer_id=49 reservation=0x200040e2078 held=104 groups=8192
+DIAG reject consumer=FinalHashAggregateStream[2] id=29 reservation=0x200040e0e78 held=104 additional=507920 num_spill=31 unspillable=0 spillable=132824 share=135300
+DIAG input-refusal-spill consumer_id=29 reservation=0x200040e0e78 held=104 groups=8192
+DIAG reject consumer=FinalHashAggregateStream[3] id=33 reservation=0x200040e1478 held=104 additional=507920 num_spill=31 unspillable=0 spillable=132824 share=135300
+DIAG reject consumer=FinalHashAggregateStream[6] id=53 reservation=0x200040e2678 held=104 additional=507920 num_spill=31 unspillable=0 spillable=132824 share=135300
+DIAG input-refusal-spill consumer_id=33 reservation=0x200040e1478 held=104 groups=8192
+DIAG reject consumer=FinalHashAggregateStream[4] id=38 reservation=0x200040e1a78 held=104 additional=507920 num_spill=31 unspillable=0 spillable=526616 share=135300
+DIAG input-refusal-spill consumer_id=53 reservation=0x200040e2678 held=104 groups=8192
+DIAG input-refusal-spill consumer_id=38 reservation=0x200040e1a78 held=104 groups=8192
+DIAG reject consumer=FinalHashAggregateStream[7] id=57 reservation=0x200040e2c78 held=104 additional=507920 num_spill=31 unspillable=0 spillable=657880 share=135300
+DIAG reject consumer=FinalHashAggregateStream[0] id=21 reservation=0x200040e0278 held=104 additional=507920 num_spill=31 unspillable=0 spillable=657880 share=135300
+DIAG input-refusal-spill consumer_id=57 reservation=0x200040e2c78 held=104 groups=8192
+DIAG input-refusal-spill consumer_id=21 reservation=0x200040e0278 held=104 groups=8192
+DIAG reject consumer=FinalHashAggregateStream[1] id=25 reservation=0x200040e0878 held=104 additional=507920 num_spill=31 unspillable=0 spillable=657880 share=135300
+DIAG input-refusal-spill consumer_id=25 reservation=0x200040e0878 held=104 groups=8192
+DIAG reject consumer=FinalHashAggregateStream[5] id=49 reservation=0x200040e2078 held=104 additional=507920 num_spill=31 unspillable=0 spillable=657880 share=135300
+DIAG input-refusal-spill consumer_id=49 reservation=0x200040e2078 held=104 groups=8192
+DIAG reject consumer=FinalHashAggregateStream[2] id=29 reservation=0x200040e0e78 held=104 additional=507920 num_spill=31 unspillable=0 spillable=657880 share=135300
+DIAG input-refusal-spill consumer_id=29 reservation=0x200040e0e78 held=104 groups=8192
+DIAG reject consumer=FinalHashAggregateStream[3] id=33 reservation=0x200040e1478 held=104 additional=507920 num_spill=31 unspillable=0 spillable=789144 share=135300
+DIAG reject consumer=FinalHashAggregateStream[6] id=53 reservation=0x200040e2678 held=104 additional=507920 num_spill=31 unspillable=0 spillable=789144 share=135300
+DIAG input-refusal-spill consumer_id=33 reservation=0x200040e1478 held=104 groups=8192
+DIAG reject consumer=FinalHashAggregateStream[4] id=38 reservation=0x200040e1a78 held=104 additional=507920 num_spill=31 unspillable=0 spillable=789144 share=135300
+DIAG input-refusal-spill consumer_id=53 reservation=0x200040e2678 held=104 groups=8192
+DIAG input-refusal-spill consumer_id=38 reservation=0x200040e1a78 held=104 groups=8192
+DIAG reject consumer=FinalHashAggregateStream[0] id=21 reservation=0x200040e0278 held=104 additional=507920 num_spill=29 unspillable=0 spillable=920200 share=144631
+DIAG input-refusal-spill consumer_id=21 reservation=0x200040e0278 held=104 groups=8192
+DIAG reject consumer=FinalHashAggregateStream[7] id=57 reservation=0x200040e2c78 held=104 additional=507920 num_spill=29 unspillable=0 spillable=920200 share=144631
+DIAG reject consumer=FinalHashAggregateStream[5] id=49 reservation=0x200040e2078 held=104 additional=507920 num_spill=29 unspillable=0 spillable=920200 share=144631
+DIAG input-refusal-spill consumer_id=57 reservation=0x200040e2c78 held=104 groups=8192
+DIAG input-refusal-spill consumer_id=49 reservation=0x200040e2078 held=104 groups=8192
+DIAG reject consumer=FinalHashAggregateStream[1] id=25 reservation=0x200040e0878 held=104 additional=507920 num_spill=29 unspillable=0 spillable=657672 share=144631
+DIAG input-refusal-spill consumer_id=25 reservation=0x200040e0878 held=104 groups=8192
+DIAG reject consumer=FinalHashAggregateStream[3] id=33 reservation=0x200040e1478 held=104 additional=507920 num_spill=29 unspillable=0 spillable=657672 share=144631
+DIAG reject consumer=FinalHashAggregateStream[4] id=38 reservation=0x200040e1a78 held=104 additional=507920 num_spill=29 unspillable=0 spillable=526408 share=144631
+DIAG input-refusal-spill consumer_id=33 reservation=0x200040e1478 held=104 groups=8192
+DIAG input-refusal-spill consumer_id=38 reservation=0x200040e1a78 held=104 groups=8192
+DIAG reject consumer=FinalHashAggregateStream[2] id=29 reservation=0x200040e0e78 held=104 additional=507920 num_spill=29 unspillable=0 spillable=657672 share=144631
+DIAG reject consumer=FinalHashAggregateStream[6] id=53 reservation=0x200040e2678 held=104 additional=507920 num_spill=29 unspillable=0 spillable=526408 share=144631
+DIAG input-refusal-spill consumer_id=29 reservation=0x200040e0e78 held=104 groups=8192
+DIAG input-refusal-spill consumer_id=53 reservation=0x200040e2678 held=104 groups=8192
+DIAG reject consumer=FinalHashAggregateStream[0] id=21 reservation=0x200040e0278 held=104 additional=507920 num_spill=29 unspillable=0 spillable=657672 share=144631
+DIAG input-refusal-spill consumer_id=21 reservation=0x200040e0278 held=104 groups=8192
+DIAG reject consumer=FinalHashAggregateStream[5] id=49 reservation=0x200040e2078 held=104 additional=507920 num_spill=29 unspillable=0 spillable=657672 share=144631
+DIAG input-refusal-spill consumer_id=49 reservation=0x200040e2078 held=104 groups=8192
+DIAG reject consumer=FinalHashAggregateStream[7] id=57 reservation=0x200040e2c78 held=104 additional=507920 num_spill=28 unspillable=0 spillable=526304 share=149796
+DIAG reject consumer=FinalHashAggregateStream[3] id=33 reservation=0x200040e1478 held=104 additional=507920 num_spill=28 unspillable=0 spillable=526304 share=149796
+DIAG input-refusal-spill consumer_id=57 reservation=0x200040e2c78 held=104 groups=8192
+DIAG reject consumer=FinalHashAggregateStream[1] id=25 reservation=0x200040e0878 held=104 additional=507920 num_spill=27 unspillable=0 spillable=394936 share=155344
+DIAG input-refusal-spill consumer_id=33 reservation=0x200040e1478 held=104 groups=8192
+DIAG reject consumer=FinalHashAggregateStream[4] id=38 reservation=0x200040e1a78 held=104 additional=507920 num_spill=27 unspillable=0 spillable=394936 share=155344
+DIAG input-refusal-spill consumer_id=25 reservation=0x200040e0878 held=104 groups=8192
+DIAG input-refusal-spill consumer_id=38 reservation=0x200040e1a78 held=104 groups=8192
+DIAG reject consumer=FinalHashAggregateStream[6] id=53 reservation=0x200040e2678 held=104 additional=507920 num_spill=27 unspillable=0 spillable=394936 share=155344
+DIAG input-refusal-spill consumer_id=53 reservation=0x200040e2678 held=104 groups=8192
+DIAG reject consumer=FinalHashAggregateStream[2] id=29 reservation=0x200040e0e78 held=104 additional=507920 num_spill=27 unspillable=0 spillable=526200 share=155344
+DIAG input-refusal-spill consumer_id=29 reservation=0x200040e0e78 held=104 groups=8192
+DIAG reject consumer=FinalHashAggregateStream[0] id=21 reservation=0x200040e0278 held=104 additional=507920 num_spill=26 unspillable=0 spillable=919888 share=161319
+DIAG input-refusal-spill consumer_id=21 reservation=0x200040e0278 held=104 groups=8192
+DIAG reject consumer=FinalHashAggregateStream[7] id=57 reservation=0x200040e2c78 held=104 additional=507920 num_spill=26 unspillable=0 spillable=919888 share=161319
+DIAG reject consumer=FinalHashAggregateStream[5] id=49 reservation=0x200040e2078 held=104 additional=507920 num_spill=26 unspillable=0 spillable=919888 share=161319
+DIAG input-refusal-spill consumer_id=57 reservation=0x200040e2c78 held=104 groups=8192
+DIAG input-refusal-spill consumer_id=49 reservation=0x200040e2078 held=104 groups=8192
+DIAG reject consumer=FinalHashAggregateStream[3] id=33 reservation=0x200040e1478 held=104 additional=507920 num_spill=25 unspillable=0 spillable=525992 share=167772
+DIAG input-refusal-spill consumer_id=33 reservation=0x200040e1478 held=104 groups=8192
+DIAG reject consumer=FinalHashAggregateStream[4] id=38 reservation=0x200040e1a78 held=104 additional=507920 num_spill=25 unspillable=0 spillable=525992 share=167772
+DIAG input-refusal-spill consumer_id=38 reservation=0x200040e1a78 held=104 groups=8192
+DIAG reject consumer=FinalHashAggregateStream[1] id=25 reservation=0x200040e0878 held=104 additional=507920 num_spill=25 unspillable=0 spillable=525992 share=167772
+DIAG input-refusal-spill consumer_id=25 reservation=0x200040e0878 held=104 groups=8192
+DIAG reject consumer=FinalHashAggregateStream[6] id=53 reservation=0x200040e2678 held=104 additional=507920 num_spill=25 unspillable=0 spillable=263464 share=167772
+DIAG input-refusal-spill consumer_id=53 reservation=0x200040e2678 held=104 groups=8192
+DIAG reject consumer=FinalHashAggregateStream[2] id=29 reservation=0x200040e0e78 held=104 additional=507920 num_spill=25 unspillable=0 spillable=263464 share=167772
+DIAG input-refusal-spill consumer_id=29 reservation=0x200040e0e78 held=104 groups=8192
+DIAG reject consumer=FinalHashAggregateStream[0] id=21 reservation=0x200040e0278 held=104 additional=507920 num_spill=25 unspillable=0 spillable=263464 share=167772
+DIAG reject consumer=FinalHashAggregateStream[7] id=57 reservation=0x200040e2c78 held=104 additional=507920 num_spill=25 unspillable=0 spillable=132200 share=167772
+DIAG input-refusal-spill consumer_id=21 reservation=0x200040e0278 held=104 groups=8192
+DIAG input-refusal-spill consumer_id=57 reservation=0x200040e2c78 held=104 groups=8192
+DIAG reject consumer=FinalHashAggregateStream[6] id=53 reservation=0x200040e2678 held=104 additional=507920 num_spill=24 unspillable=0 spillable=657152 share=174762
+DIAG reject consumer=FinalHashAggregateStream[1] id=25 reservation=0x200040e0878 held=104 additional=507920 num_spill=24 unspillable=0 spillable=657152 share=174762
+DIAG input-refusal-spill consumer_id=53 reservation=0x200040e2678 held=104 groups=8192
+DIAG input-refusal-spill consumer_id=25 reservation=0x200040e0878 held=104 groups=8192
+DIAG reject consumer=FinalHashAggregateStream[2] id=29 reservation=0x200040e0e78 held=104 additional=507920 num_spill=24 unspillable=0 spillable=788416 share=174762
+DIAG input-refusal-spill consumer_id=29 reservation=0x200040e0e78 held=104 groups=8192
+DIAG reject consumer=FinalHashAggregateStream[3] id=33 reservation=0x200040e1478 held=104 additional=321124 num_spill=24 unspillable=0 spillable=657152 share=174762
+DIAG input-refusal-spill consumer_id=33 reservation=0x200040e1478 held=104 groups=4231
+DIAG reject consumer=FinalHashAggregateStream[5] id=49 reservation=0x200040e2078 held=104 additional=321184 num_spill=24 unspillable=0 spillable=525888 share=174762
+DIAG input-refusal-spill consumer_id=49 reservation=0x200040e2078 held=104 groups=4236
+DIAG reject consumer=FinalHashAggregateStream[4] id=38 reservation=0x200040e1a78 held=104 additional=321268 num_spill=24 unspillable=0 spillable=394624 share=174762
+DIAG reject consumer=FinalHashAggregateStream[0] id=21 reservation=0x200040e0278 held=104 additional=321208 num_spill=24 unspillable=0 spillable=394624 share=174762
+DIAG input-refusal-spill consumer_id=38 reservation=0x200040e1a78 held=104 groups=4243
+DIAG reject consumer=FinalHashAggregateStream[6] id=53 reservation=0x200040e2678 held=104 additional=321124 num_spill=24 unspillable=0 spillable=263360 share=174762
+DIAG input-refusal-spill consumer_id=21 reservation=0x200040e0278 held=104 groups=4238
+DIAG input-refusal-spill consumer_id=53 reservation=0x200040e2678 held=104 groups=4231
+DIAG reject consumer=FinalHashAggregateStream[2] id=29 reservation=0x200040e0e78 held=104 additional=321352 num_spill=22 unspillable=0 spillable=263360 share=190650
+DIAG input-refusal-spill consumer_id=29 reservation=0x200040e0e78 held=104 groups=4250
+DIAG reject consumer=FinalHashAggregateStream[7] id=57 reservation=0x200040e2c78 held=104 additional=507920 num_spill=22 unspillable=0 spillable=263360 share=190650
+DIAG input-refusal-spill consumer_id=57 reservation=0x200040e2c78 held=104 groups=8192
+DIAG reject consumer=FinalHashAggregateStream[1] id=25 reservation=0x200040e0878 held=104 additional=507920 num_spill=18 unspillable=0 spillable=263360 share=233016
+DIAG input-refusal-spill consumer_id=25 reservation=0x200040e0878 held=104 groups=8192
+DIAG reject consumer=FinalHashAggregateStream[7] id=57 reservation=0x200040e2c78 held=104 additional=321364 num_spill=18 unspillable=0 spillable=132096 share=233016
+DIAG input-refusal-spill consumer_id=57 reservation=0x200040e2c78 held=104 groups=4251
+DIAG reject consumer=FinalHashAggregateStream[1] id=25 reservation=0x200040e0878 held=104 additional=321232 num_spill=17 unspillable=0 spillable=832 share=246723
+DIAG input-done-start-replay consumer=FinalHashAggregateStream[5] id=49 main_reservation=0x200040e2078 held_before_reset=104
+DIAG replay-init partition=5 spill_files=31 replay_table_reservation=0x7312eb9fa210 held=0 max_batch_memory=[131072, 131072, 131072, 131072, 131072, 131072, 131072, 131072, 131072, 131072, 131072, 131072, 131072, 131072, 131072, 131072, 131072, 131072, 131072, 131072, 131072, 131072, 131072, 131072, 131072, 131072, 131072, 131072, 131072, 131072, 67776]
+DIAG replay-merge-reservation partition=5 merge_reservation=0x7312eb9f9c30 held=0
+DIAG clustered-final-table-init consumer=FinalHashAggregateStream[5] partition=5 reservation=0x7312eb9f9c40 bytes=5560 can_spill_here=false
+DIAG input-refusal-spill consumer_id=25 reservation=0x200040e0878 held=104 groups=4240
+DIAG reject consumer=FinalHashAggregateStream[5] id=49 reservation=0x7312eb9f92b0 held=0 additional=1048576 num_spill=17 unspillable=0 spillable=6288 share=246723
+DIAG reject consumer=FinalHashAggregateStream[5] id=49 reservation=0x7312eb9f92b0 held=0 additional=524288 num_spill=17 unspillable=0 spillable=6288 share=246723
+DIAG input-done-start-replay consumer=FinalHashAggregateStream[3] id=33 main_reservation=0x200040e1478 held_before_reset=104
+DIAG reject consumer=FinalHashAggregateStream[5] id=49 reservation=0x200049b0290 held=0 additional=262144 num_spill=17 unspillable=0 spillable=6288 share=246723
+DIAG backtrace id=49 reservation=0x200049b0290
+   0: try_grow
+             at /work/df-diag/datafusion/execution/src/memory_pool/pool.rs:245:146
+   1: try_grow<datafusion_execution::memory_pool::pool::FairSpillPool>
+             at /work/df-diag/datafusion/execution/src/memory_pool/pool.rs:596:14
+   2: try_grow
+             at /work/df-diag/datafusion/execution/src/memory_pool/mod.rs:468:32
+   3: {async_fn#0}
+             at /work/df-diag/datafusion/physical-plan/src/sorts/multi_level_merge.rs:741:14
+   4: {async_fn#0}
+             at /work/df-diag/datafusion/physical-plan/src/sorts/multi_level_merge.rs:257:26
+   5: poll_next<datafusion_physical_plan::sorts::multi_level_merge::{impl#1}::create_stream::{async_fn_env#0}>
+             at /cargo/registry/src/index.crates.io-1949cf8c6b5b557f/futures-util-0.3.34/src/stream/once.rs:46:37
+   6: try_poll_next<futures_util::stream::once::Once<datafusion_physical_plan::sorts::multi_level_merge::{impl#1}::create_stream::{async_fn_env#0}>, core::pin::Pin<alloc::boxed::Box<(dyn datafusion_execution::stream::RecordBatchStream<Item=core::result::Result<arrow_array::record_batch::RecordBatch, datafusion_common::error::DataFusionError>> + core::marker::Send), alloc::alloc::Global>>, datafusion_common::error::DataFusionError>
+             at /cargo/registry/src/index.crates.io-1949cf8c6b5b557f/futures-core-0.3.34/src/stream.rs:206:14
+   7: poll_next<futures_util::stream::once::Once<datafusion_physical_plan::sorts::multi_level_merge::{impl#1}::create_stream::{async_fn_env#0}>>
+             at /cargo/registry/src/index.crates.io-1949cf8c6b5b557f/futures-util-0.3.34/src/stream/try_stream/try_flatten.rs:66:65
+   8: poll_next<futures_util::stream::try_stream::try_flatten::TryFlatten<futures_util::stream::once::Once<datafusion_physical_plan::sorts::multi_level_merge::{impl#1}::create_stream::{async_fn_env#0}>>>
+             at /work/df-diag/datafusion/physical-plan/src/stream.rs:456:33
+   9: poll_next<alloc::boxed::Box<(dyn datafusion_execution::stream::RecordBatchStream<Item=core::result::Result<arrow_array::record_batch::RecordBatch, datafusion_common::error::DataFusionError>> + core::marker::Send), alloc::alloc::Global>>
+             at /cargo/registry/src/index.crates.io-1949cf8c6b5b557f/futures-core-0.3.34/src/stream.rs:130:33
+  10: poll_next<core::pin::Pin<alloc::boxed::Box<(dyn datafusion_execution::stream::RecordBatchStream<Item=core::result::Result<arrow_array::record_batch::RecordBatch, datafusion_common::error::DataFusionError>> + core::marker::Send), alloc::alloc::Global>>, datafusion_physical_plan::aggregates::spill::{impl#0}::into_replay_stream::{closure_env#0}>
+             at /cargo/registry/src/index.crates.io-1949cf8c6b5b557f/futures-util-0.3.34/src/stream/stream/map.rs:58:47
+  11: poll_next<futures_util::stream::stream::map::Map<core::pin::Pin<alloc::boxed::Box<(dyn datafusion_execution::stream::RecordBatchStream<Item=core::result::Result<arrow_array::record_batch::RecordBatch, datafusion_common::error::DataFusionError>> + core::marker::Send), alloc::alloc::Global>>, datafusion_physical_plan::aggregates::spill::{impl#0}::into_replay_stream::{closure_env#0}>>
+             at /work/df-diag/datafusion/physical-plan/src/stream.rs:456:33
+  12: poll_next<alloc::boxed::Box<(dyn datafusion_execution::stream::RecordBatchStream<Item=core::result::Result<arrow_array::record_batch::RecordBatch, datafusion_common::error::DataFusionError>> + core::marker::Send), alloc::alloc::Global>>
+             at /cargo/registry/src/index.crates.io-1949cf8c6b5b557f/futures-core-0.3.34/src/stream.rs:130:33
+  13: poll_next_unpin<core::pin::Pin<alloc::boxed::Box<(dyn datafusion_execution::stream::RecordBatchStream<Item=core::result::Result<arrow_array::record_batch::RecordBatch, datafusion_common::error::DataFusionError>> + core::marker::Send), alloc::alloc::Global>>>
+             at /cargo/registry/src/index.crates.io-1949cf8c6b5b557f/futures-util-0.3.34/src/stream/stream/mod.rs:1637:24
+  14: poll<core::pin::Pin<alloc::boxed::Box<(dyn datafusion_execution::stream::RecordBatchStream<Item=core::result::Result<arrow_array::record_batch::RecordBatch, datafusion_common::error::DataFusionError>> + core::marker::Send), alloc::alloc::Global>>>
+             at /cargo/registry/src/index.crates.io-1949cf8c6b5b557f/futures-util-0.3.34/src/stream/stream/next.rs:32:21
+  15: {async_fn#0}
+             at /work/df-diag/datafusion/physical-plan/src/aggregates/clustered_final_stream.rs:326:51
+  16: {async_block#0}
+             at /work/df-diag/datafusion/physical-plan/src/aggregates/clustered_final_stream.rs:283:74
+  17: {async_block#0}<arrow_array::record_batch::RecordBatch, datafusion_common::error::DataFusionError, datafusion_physical_plan::aggregates::clustered_final_stream::{impl#0}::into_stream::{closure#0}::{async_block_env#0}, datafusion_physical_plan::aggregates::clustered_final_stream::{impl#0}::into_stream::{closure_env#0}>
+             at /work/df-diag/datafusion/execution/src/async_stream.rs:80:48
+  18: poll_next<core::result::Result<arrow_array::record_batch::RecordBatch, datafusion_common::error::DataFusionError>, datafusion_execution::async_stream::async_try_stream::{async_block_env#0}<arrow_array::record_batch::RecordBatch, datafusion_common::error::DataFusionError, datafusion_physical_plan::aggregates::clustered_final_stream::{impl#0}::into_stream::{closure#0}::{async_block_env#0}, datafusion_physical_plan::aggregates::clustered_final_stream::{impl#0}::into_stream::{closure_env#0}>>
+             at /work/df-diag/datafusion/execution/src/async_stream.rs:267:34
+  19: poll_next<datafusion_execution::async_stream::AsyncStream<core::result::Result<arrow_array::record_batch::RecordBatch, datafusion_common::error::DataFusionError>, datafusion_execution::async_stream::async_try_stream::{async_block_env#0}<arrow_array::record_batch::RecordBatch, datafusion_common::error::DataFusionError, datafusion_physical_plan::aggregates::clustered_final_stream::{impl#0}::into_stream::{closure#0}::{async_block_env#0}, datafusion_physical_plan::aggregates::clustered_final_stream::{impl#0}::into_stream::{closure_env#0}>>>
+             at /work/df-diag/datafusion/physical-plan/src/stream.rs:456:33
+  20: poll_next<alloc::boxed::Box<(dyn datafusion_execution::stream::RecordBatchStream<Item=core::result::Result<arrow_array::record_batch::RecordBatch, datafusion_common::error::DataFusionError>> + core::marker::Send), alloc::alloc::Global>>
+             at /cargo/registry/src/index.crates.io-1949cf8c6b5b557f/futures-core-0.3.34/src/stream.rs:130:33
+  21: poll_next_unpin<core::pin::Pin<alloc::boxed::Box<(dyn datafusion_execution::stream::RecordBatchStream<Item=core::result::Result<arrow_array::record_batch::RecordBatch, datafusion_common::error::DataFusionError>> + core::marker::Send), alloc::alloc::Global>>>
+             at /cargo/registry/src/index.crates.io-1949cf8c6b5b557f/futures-util-0.3.34/src/stream/stream/mod.rs:1637:24
+  22: poll_next
+             at /work/df-diag/datafusion/physical-plan/src/stream.rs:587:35
+  23: poll_next<alloc::boxed::Box<(dyn datafusion_execution::stream::RecordBatchStream<Item=core::result::Result<arrow_array::record_batch::RecordBatch, datafusion_common::error::DataFusionError>> + core::marker::Send), alloc::alloc::Global>>
+             at /cargo/registry/src/index.crates.io-1949cf8c6b5b557f/futures-core-0.3.34/src/stream.rs:130:33
+  24: poll_next_unpin<core::pin::Pin<alloc::boxed::Box<(dyn datafusion_execution::stream::RecordBatchStream<Item=core::result::Result<arrow_array::record_batch::RecordBatch, datafusion_common::error::DataFusionError>> + core::marker::Send), alloc::alloc::Global>>>
+             at /cargo/registry/src/index.crates.io-1949cf8c6b5b557f/futures-util-0.3.34/src/stream/stream/mod.rs:1637:24
+  25: poll<core::pin::Pin<alloc::boxed::Box<(dyn datafusion_execution::stream::RecordBatchStream<Item=core::result::Result<arrow_array::record_batch::RecordBatch, datafusion_common::error::DataFusionError>> + core::marker::Send), alloc::alloc::Global>>>
+             at /cargo/registry/src/index.crates.io-1949cf8c6b5b557f/futures-util-0.3.34/src/stream/stream/next.rs:32:21
+  26: {async_fn#0}
+             at /work/df-diag/datafusion/physical-plan/src/aggregates/hash_stream.rs:781:54
+  27: {async_block#0}
+             at /work/df-diag/datafusion/physical-plan/src/aggregates/hash_stream.rs:626:26
+  28: {async_block#0}<arrow_array::record_batch::RecordBatch, datafusion_common::error::DataFusionError, datafusion_physical_plan::aggregates::hash_stream::{impl#1}::create_stream::{closure#0}::{async_block_env#0}, datafusion_physical_plan::aggregates::hash_stream::{impl#1}::create_stream::{closure_env#0}>
+             at /work/df-diag/datafusion/execution/src/async_stream.rs:80:48
+  29: poll_next<core::result::Result<arrow_array::record_batch::RecordBatch, datafusion_common::error::DataFusionError>, datafusion_execution::async_stream::async_try_stream::{async_block_env#0}<arrow_array::record_batch::RecordBatch, datafusion_common::error::DataFusionError, datafusion_physical_plan::aggregates::hash_stream::{impl#1}::create_stream::{closure#0}::{async_block_env#0}, datafusion_physical_plan::aggregates::hash_stream::{impl#1}::create_stream::{closure_env#0}>>
+             at /work/df-diag/datafusion/execution/src/async_stream.rs:267:34
+  30: poll_next<datafusion_execution::async_stream::AsyncStream<core::result::Result<arrow_array::record_batch::RecordBatch, datafusion_common::error::DataFusionError>, datafusion_execution::async_stream::async_try_stream::{async_block_env#0}<arrow_array::record_batch::RecordBatch, datafusion_common::error::DataFusionError, datafusion_physical_plan::aggregates::hash_stream::{impl#1}::create_stream::{closure#0}::{async_block_env#0}, datafusion_physical_plan::aggregates::hash_stream::{impl#1}::create_stream::{closure_env#0}>>>
+             at /work/df-diag/datafusion/physical-plan/src/stream.rs:456:33
+  31: poll_next<alloc::boxed::Box<(dyn datafusion_execution::stream::RecordBatchStream<Item=core::result::Result<arrow_array::record_batch::RecordBatch, datafusion_common::error::DataFusionError>> + core::marker::Send), alloc::alloc::Global>>
+             at /cargo/registry/src/index.crates.io-1949cf8c6b5b557f/futures-core-0.3.34/src/stream.rs:130:33
+  32: poll_next_unpin<core::pin::Pin<alloc::boxed::Box<(dyn datafusion_execution::stream::RecordBatchStream<Item=core::result::Result<arrow_array::record_batch::RecordBatch, datafusion_common::error::DataFusionError>> + core::marker::Send), alloc::alloc::Global>>>
+             at /cargo/registry/src/index.crates.io-1949cf8c6b5b557f/futures-util-0.3.34/src/stream/stream/mod.rs:1637:24
+  33: poll<core::pin::Pin<alloc::boxed::Box<(dyn datafusion_execution::stream::RecordBatchStream<Item=core::result::Result<arrow_array::record_batch::RecordBatch, datafusion_common::error::DataFusionError>> + core::marker::Send), alloc::alloc::Global>>>
+             at /cargo/registry/src/index.crates.io-1949cf8c6b5b557f/futures-util-0.3.34/src/stream/stream/next.rs:32:21
+  34: {async_block#1}
+             at /work/df-diag/datafusion/physical-plan/src/sorts/sort.rs:1844:62
+  35: poll_next<datafusion_physical_plan::sorts::sort::{impl#6}::execute::{async_block_env#1}>
+             at /cargo/registry/src/index.crates.io-1949cf8c6b5b557f/futures-util-0.3.34/src/stream/once.rs:46:37
+  36: try_poll_next<futures_util::stream::once::Once<datafusion_physical_plan::sorts::sort::{impl#6}::execute::{async_block_env#1}>, core::pin::Pin<alloc::boxed::Box<(dyn datafusion_execution::stream::RecordBatchStream<Item=core::result::Result<arrow_array::record_batch::RecordBatch, datafusion_common::error::DataFusionError>> + core::marker::Send), alloc::alloc::Global>>, datafusion_common::error::DataFusionError>
+             at /cargo/registry/src/index.crates.io-1949cf8c6b5b557f/futures-core-0.3.34/src/stream.rs:206:14
+  37: poll_next<futures_util::stream::once::Once<datafusion_physical_plan::sorts::sort::{impl#6}::execute::{async_block_env#1}>>
+             at /cargo/registry/src/index.crates.io-1949cf8c6b5b557f/futures-util-0.3.34/src/stream/try_stream/try_flatten.rs:66:65
+  38: poll_next<futures_util::stream::try_stream::try_flatten::TryFlatten<futures_util::stream::once::Once<datafusion_physical_plan::sorts::sort::{impl#6}::execute::{async_block_env#1}>>>
+             at /work/df-diag/datafusion/physical-plan/src/stream.rs:456:33
+  39: poll_next<alloc::boxed::Box<(dyn datafusion_execution::stream::RecordBatchStream<Item=core::result::Result<arrow_array::record_batch::RecordBatch, datafusion_common::error::DataFusionError>> + core::marker::Send), alloc::alloc::Global>>
+             at /cargo/registry/src/index.crates.io-1949cf8c6b5b557f/futures-core-0.3.34/src/stream.rs:130:33
+  40: poll_next_unpin<core::pin::Pin<alloc::boxed::Box<(dyn datafusion_execution::stream::RecordBatchStream<Item=core::result::Result<arrow_array::record_batch::RecordBatch, datafusion_common::error::DataFusionError>> + core::marker::Send), alloc::alloc::Global>>>
+             at /cargo/registry/src/index.crates.io-1949cf8c6b5b557f/futures-util-0.3.34/src/stream/stream/mod.rs:1637:24
+  41: poll_next
+             at /work/df-diag/datafusion/physical-plan/src/projection.rs:768:31
+  42: poll_next<alloc::boxed::Box<(dyn datafusion_execution::stream::RecordBatchStream<Item=core::result::Result<arrow_array::record_batch::RecordBatch, datafusion_common::error::DataFusionError>> + core::marker::Send), alloc::alloc::Global>>
+             at /cargo/registry/src/index.crates.io-1949cf8c6b5b557f/futures-core-0.3.34/src/stream.rs:130:33
+  43: poll_next_unpin<core::pin::Pin<alloc::boxed::Box<(dyn datafusion_execution::stream::RecordBatchStream<Item=core::result::Result<arrow_array::record_batch::RecordBatch, datafusion_common::error::DataFusionError>> + core::marker::Send), alloc::alloc::Global>>>
+             at /cargo/registry/src/index.crates.io-1949cf8c6b5b557f/futures-util-0.3.34/src/stream/stream/mod.rs:1637:24
+  44: poll<core::pin::Pin<alloc::boxed::Box<(dyn datafusion_execution::stream::RecordBatchStream<Item=core::result::Result<arrow_array::record_batch::RecordBatch, datafusion_common::error::DataFusionError>> + core::marker::Send), alloc::alloc::Global>>>
+             at /cargo/registry/src/index.crates.io-1949cf8c6b5b557f/futures-util-0.3.34/src/stream/stream/next.rs:32:21
+  45: {async_block#0}
+             at /work/df-diag/datafusion/physical-plan/src/common.rs:200:40
+  46: {async_block#0}<core::result::Result<(), datafusion_common::error::DataFusionError>, datafusion_physical_plan::common::spawn_buffered::{async_block_env#0}>
+             at /work/df-diag/datafusion/common-runtime/src/trace_utils.rs:124:29
+  47: poll<alloc::boxed::Box<(dyn core::future::future::Future<Output=alloc::boxed::Box<(dyn core::any::Any + core::marker::Send), alloc::alloc::Global>> + core::marker::Send), alloc::alloc::Global>>
+             at /rustc/58cf8f9c35b355199727627d07ae34a4e2846d67/library/core/src/future/future.rs:133:9
+  48: poll<core::pin::Pin<alloc::boxed::Box<(dyn core::future::future::Future<Output=alloc::boxed::Box<(dyn core::any::Any + core::marker::Send), alloc::alloc::Global>> + core::marker::Send), alloc::alloc::Global>>, datafusion_common_runtime::trace_utils::trace_future::{closure_env#1}<core::result::Result<(), datafusion_common::error::DataFusionError>, datafusion_physical_plan::stream::{impl#1}::run_input::{async_block_env#0}>, core::result::Result<(), datafusion_common::error::DataFusionError>>
+             at /cargo/registry/src/index.crates.io-1949cf8c6b5b557f/futures-util-0.3.34/src/future/future/map.rs:55:44
+  49: poll<core::pin::Pin<alloc::boxed::Box<(dyn core::future::future::Future<Output=alloc::boxed::Box<(dyn core::any::Any + core::marker::Send), alloc::alloc::Global>> + core::marker::Send), alloc::alloc::Global>>, datafusion_common_runtime::trace_utils::trace_future::{closure_env#1}<core::result::Result<(), datafusion_common::error::DataFusionError>, datafusion_physical_plan::stream::{impl#1}::run_input::{async_block_env#0}>>
+             at /cargo/registry/src/index.crates.io-1949cf8c6b5b557f/futures-util-0.3.34/src/lib.rs:85:35
+  50: poll<alloc::boxed::Box<(dyn core::future::future::Future<Output=core::result::Result<(), datafusion_common::error::DataFusionError>> + core::marker::Send), alloc::alloc::Global>>
+             at /rustc/58cf8f9c35b355199727627d07ae34a4e2846d67/library/core/src/future/future.rs:133:9
+  51: {closure#0}<core::pin::Pin<alloc::boxed::Box<(dyn core::future::future::Future<Output=core::result::Result<(), datafusion_common::error::DataFusionError>> + core::marker::Send), alloc::alloc::Global>>, alloc::sync::Arc<tokio::runtime::scheduler::multi_thread::handle::Handle, alloc::alloc::Global>>
+             at /cargo/registry/src/index.crates.io-1949cf8c6b5b557f/tokio-1.54.1/src/runtime/task/core.rs:380:24
+  52: with_mut<tokio::runtime::task::core::Stage<core::pin::Pin<alloc::boxed::Box<(dyn core::future::future::Future<Output=core::result::Result<(), datafusion_common::error::DataFusionError>> + core::marker::Send), alloc::alloc::Global>>>, core::task::poll::Poll<core::result::Result<(), datafusion_common::error::DataFusionError>>, tokio::runtime::task::core::{impl#6}::poll::{closure_env#0}<core::pin::Pin<alloc::boxed::Box<(dyn core::future::future::Future<Output=core::result::Result<(), datafusion_common::error::DataFusionError>> + core::marker::Send), alloc::alloc::Global>>, alloc::sync::Arc<tokio::runtime::scheduler::multi_thread::handle::Handle, alloc::alloc::Global>>>
+             at /cargo/registry/src/index.crates.io-1949cf8c6b5b557f/tokio-1.54.1/src/loom/std/unsafe_cell.rs:16:9
+  53: poll<core::pin::Pin<alloc::boxed::Box<(dyn core::future::future::Future<Output=core::result::Result<(), datafusion_common::error::DataFusionError>> + core::marker::Send), alloc::alloc::Global>>, alloc::sync::Arc<tokio::runtime::scheduler::multi_thread::handle::Handle, alloc::alloc::Global>>
+             at /cargo/registry/src/index.crates.io-1949cf8c6b5b557f/tokio-1.54.1/src/runtime/task/core.rs:369:30
+  54: {closure#0}<core::pin::Pin<alloc::boxed::Box<(dyn core::future::future::Future<Output=core::result::Result<(), datafusion_common::error::DataFusionError>> + core::marker::Send), alloc::alloc::Global>>, alloc::sync::Arc<tokio::runtime::scheduler::multi_thread::handle::Handle, alloc::alloc::Global>>
+             at /cargo/registry/src/index.crates.io-1949cf8c6b5b557f/tokio-1.54.1/src/runtime/task/harness.rs:537:30
+  55: call_once<core::task::poll::Poll<core::result::Result<(), datafusion_common::error::DataFusionError>>, tokio::runtime::task::harness::poll_future::{closure_env#0}<core::pin::Pin<alloc::boxed::Box<(dyn core::future::future::Future<Output=core::result::Result<(), datafusion_common::error::DataFusionError>> + core::marker::Send), alloc::alloc::Global>>, alloc::sync::Arc<tokio::runtime::scheduler::multi_thread::handle::Handle, alloc::alloc::Global>>>
+             at /rustc/58cf8f9c35b355199727627d07ae34a4e2846d67/library/core/src/panic/unwind_safe.rs:275:9
+  56: do_call<core::panic::unwind_safe::AssertUnwindSafe<tokio::runtime::task::harness::poll_future::{closure_env#0}<core::pin::Pin<alloc::boxed::Box<(dyn core::future::future::Future<Output=core::result::Result<(), datafusion_common::error::DataFusionError>> + core::marker::Send), alloc::alloc::Global>>, alloc::sync::Arc<tokio::runtime::scheduler::multi_thread::handle::Handle, alloc::alloc::Global>>>, core::task::poll::Poll<core::result::Result<(), datafusion_common::error::DataFusionError>>>
+             at /rustc/58cf8f9c35b355199727627d07ae34a4e2846d67/library/std/src/panicking.rs:576:43
+  57: catch_unwind<core::task::poll::Poll<core::result::Result<(), datafusion_common::error::DataFusionError>>, core::panic::unwind_safe::AssertUnwindSafe<tokio::runtime::task::harness::poll_future::{closure_env#0}<core::pin::Pin<alloc::boxed::Box<(dyn core::future::future::Future<Output=core::result::Result<(), datafusion_common::error::DataFusionError>> + core::marker::Send), alloc::alloc::Global>>, alloc::sync::Arc<tokio::runtime::scheduler::multi_thread::handle::Handle, alloc::alloc::Global>>>>
+             at /rustc/58cf8f9c35b355199727627d07ae34a4e2846d67/library/std/src/panicking.rs:544:19
+  58: catch_unwind<core::panic::unwind_safe::AssertUnwindSafe<tokio::runtime::task::harness::poll_future::{closure_env#0}<core::pin::Pin<alloc::boxed::Box<(dyn core::future::future::Future<Output=core::result::Result<(), datafusion_common::error::DataFusionError>> + core::marker::Send), alloc::alloc::Global>>, alloc::sync::Arc<tokio::runtime::scheduler::multi_thread::handle::Handle, alloc::alloc::Global>>>, core::task::poll::Poll<core::result::Result<(), datafusion_common::error::DataFusionError>>>
+             at /rustc/58cf8f9c35b355199727627d07ae34a4e2846d67/library/std/src/panic.rs:359:14
+  59: poll_future<core::pin::Pin<alloc::boxed::Box<(dyn core::future::future::Future<Output=core::result::Result<(), datafusion_common::error::DataFusionError>> + core::marker::Send), alloc::alloc::Global>>, alloc::sync::Arc<tokio::runtime::scheduler::multi_thread::handle::Handle, alloc::alloc::Global>>
+             at /cargo/registry/src/index.crates.io-1949cf8c6b5b557f/tokio-1.54.1/src/runtime/task/harness.rs:525:18
+  60: poll_inner<core::pin::Pin<alloc::boxed::Box<(dyn core::future::future::Future<Output=core::result::Result<(), datafusion_common::error::DataFusionError>> + core::marker::Send), alloc::alloc::Global>>, alloc::sync::Arc<tokio::runtime::scheduler::multi_thread::handle::Handle, alloc::alloc::Global>>
+             at /cargo/registry/src/index.crates.io-1949cf8c6b5b557f/tokio-1.54.1/src/runtime/task/harness.rs:210:27
+  61: poll<core::pin::Pin<alloc::boxed::Box<(dyn core::future::future::Future<Output=core::result::Result<(), datafusion_common::error::DataFusionError>> + core::marker::Send), alloc::alloc::Global>>, alloc::sync::Arc<tokio::runtime::scheduler::multi_thread::handle::Handle, alloc::alloc::Global>>
+             at /cargo/registry/src/index.crates.io-1949cf8c6b5b557f/tokio-1.54.1/src/runtime/task/harness.rs:155:20
+  62: poll<core::pin::Pin<alloc::boxed::Box<(dyn core::future::future::Future<Output=core::result::Result<(), datafusion_common::error::DataFusionError>> + core::marker::Send), alloc::alloc::Global>>, alloc::sync::Arc<tokio::runtime::scheduler::multi_thread::handle::Handle, alloc::alloc::Global>>
+             at /cargo/registry/src/index.crates.io-1949cf8c6b5b557f/tokio-1.54.1/src/runtime/task/raw.rs:337:13
+  63: poll
+             at /cargo/registry/src/index.crates.io-1949cf8c6b5b557f/tokio-1.54.1/src/runtime/task/raw.rs:267:18
+  64: run<alloc::sync::Arc<tokio::runtime::scheduler::multi_thread::handle::Handle, alloc::alloc::Global>>
+             at /cargo/registry/src/index.crates.io-1949cf8c6b5b557f/tokio-1.54.1/src/runtime/task/mod.rs:523:13
+  65: {closure#0}
+             at /cargo/registry/src/index.crates.io-1949cf8c6b5b557f/tokio-1.54.1/src/runtime/scheduler/multi_thread/worker.rs:705:18
+  66: with_budget<core::ops::control_flow::ControlFlow<(), alloc::boxed::Box<tokio::runtime::scheduler::multi_thread::worker::Core, alloc::alloc::Global>>, tokio::runtime::scheduler::multi_thread::worker::{impl#1}::run_task::{closure_env#0}>
+             at /cargo/registry/src/index.crates.io-1949cf8c6b5b557f/tokio-1.54.1/src/task/coop/mod.rs:167:5
+  67: budget<core::ops::control_flow::ControlFlow<(), alloc::boxed::Box<tokio::runtime::scheduler::multi_thread::worker::Core, alloc::alloc::Global>>, tokio::runtime::scheduler::multi_thread::worker::{impl#1}::run_task::{closure_env#0}>
+             at /cargo/registry/src/index.crates.io-1949cf8c6b5b557f/tokio-1.54.1/src/task/coop/mod.rs:133:5
+  68: run_task
+             at /cargo/registry/src/index.crates.io-1949cf8c6b5b557f/tokio-1.54.1/src/runtime/scheduler/multi_thread/worker.rs:696:9
+  69: run
+             at /cargo/registry/src/index.crates.io-1949cf8c6b5b557f/tokio-1.54.1/src/runtime/scheduler/multi_thread/worker.rs:610:35
+  70: {closure#0}
+             at /cargo/registry/src/index.crates.io-1949cf8c6b5b557f/tokio-1.54.1/src/runtime/scheduler/multi_thread/worker.rs:560:16
+  71: set<tokio::runtime::scheduler::Context, tokio::runtime::scheduler::multi_thread::worker::run::{closure#0}::{closure_env#0}, ()>
+             at /cargo/registry/src/index.crates.io-1949cf8c6b5b557f/tokio-1.54.1/src/runtime/context/scoped.rs:40:9
+  72: {closure#0}<(), tokio::runtime::scheduler::multi_thread::worker::run::{closure#0}::{closure_env#0}>
+             at /cargo/registry/src/index.crates.io-1949cf8c6b5b557f/tokio-1.54.1/src/runtime/context.rs:186:38
+  73: try_with<tokio::runtime::context::Context, tokio::runtime::context::set_scheduler::{closure_env#0}<(), tokio::runtime::scheduler::multi_thread::worker::run::{closure#0}::{closure_env#0}>, ()>
+             at /rustc/58cf8f9c35b355199727627d07ae34a4e2846d67/library/std/src/thread/local.rs:463:12
+  74: with<tokio::runtime::context::Context, tokio::runtime::context::set_scheduler::{closure_env#0}<(), tokio::runtime::scheduler::multi_thread::worker::run::{closure#0}::{closure_env#0}>, ()>
+             at /rustc/58cf8f9c35b355199727627d07ae34a4e2846d67/library/std/src/thread/local.rs:427:20
+  75: set_scheduler<(), tokio::runtime::scheduler::multi_thread::worker::run::{closure#0}::{closure_env#0}>
+             at /cargo/registry/src/index.crates.io-1949cf8c6b5b557f/tokio-1.54.1/src/runtime/context.rs:186:17
+  76: {closure#0}
+             at /cargo/registry/src/index.crates.io-1949cf8c6b5b557f/tokio-1.54.1/src/runtime/scheduler/multi_thread/worker.rs:557:9
+  77: enter_runtime<tokio::runtime::scheduler::multi_thread::worker::run::{closure_env#0}, ()>
+             at /cargo/registry/src/index.crates.io-1949cf8c6b5b557f/tokio-1.54.1/src/runtime/context/runtime.rs:65:16
+  78: run
+             at /cargo/registry/src/index.crates.io-1949cf8c6b5b557f/tokio-1.54.1/src/runtime/scheduler/multi_thread/worker.rs:549:5
+  79: {closure#0}
+             at /cargo/registry/src/index.crates.io-1949cf8c6b5b557f/tokio-1.54.1/src/runtime/scheduler/multi_thread/worker.rs:515:45
+  80: poll<tokio::runtime::scheduler::multi_thread::worker::{impl#0}::launch::{closure_env#0}, ()>
+             at /cargo/registry/src/index.crates.io-1949cf8c6b5b557f/tokio-1.54.1/src/runtime/blocking/task.rs:42:21
+  81: {closure#0}<tokio::runtime::blocking::task::BlockingTask<tokio::runtime::scheduler::multi_thread::worker::{impl#0}::launch::{closure_env#0}>, tokio::runtime::blocking::schedule::BlockingSchedule>
+             at /cargo/registry/src/index.crates.io-1949cf8c6b5b557f/tokio-1.54.1/src/runtime/task/core.rs:380:24
+  82: with_mut<tokio::runtime::task::core::Stage<tokio::runtime::blocking::task::BlockingTask<tokio::runtime::scheduler::multi_thread::worker::{impl#0}::launch::{closure_env#0}>>, core::task::poll::Poll<()>, tokio::runtime::task::core::{impl#6}::poll::{closure_env#0}<tokio::runtime::blocking::task::BlockingTask<tokio::runtime::scheduler::multi_thread::worker::{impl#0}::launch::{closure_env#0}>, tokio::runtime::blocking::schedule::BlockingSchedule>>
+             at /cargo/registry/src/index.crates.io-1949cf8c6b5b557f/tokio-1.54.1/src/loom/std/unsafe_cell.rs:16:9
+  83: poll<tokio::runtime::blocking::task::BlockingTask<tokio::runtime::scheduler::multi_thread::worker::{impl#0}::launch::{closure_env#0}>, tokio::runtime::blocking::schedule::BlockingSchedule>
+             at /cargo/registry/src/index.crates.io-1949cf8c6b5b557f/tokio-1.54.1/src/runtime/task/core.rs:369:30
+  84: {closure#0}<tokio::runtime::blocking::task::BlockingTask<tokio::runtime::scheduler::multi_thread::worker::{impl#0}::launch::{closure_env#0}>, tokio::runtime::blocking::schedule::BlockingSchedule>
+             at /cargo/registry/src/index.crates.io-1949cf8c6b5b557f/tokio-1.54.1/src/runtime/task/harness.rs:537:30
+  85: call_once<core::task::poll::Poll<()>, tokio::runtime::task::harness::poll_future::{closure_env#0}<tokio::runtime::blocking::task::BlockingTask<tokio::runtime::scheduler::multi_thread::worker::{impl#0}::launch::{closure_env#0}>, tokio::runtime::blocking::schedule::BlockingSchedule>>
+             at /rustc/58cf8f9c35b355199727627d07ae34a4e2846d67/library/core/src/panic/unwind_safe.rs:275:9
+  86: do_call<core::panic::unwind_safe::AssertUnwindSafe<tokio::runtime::task::harness::poll_future::{closure_env#0}<tokio::runtime::blocking::task::BlockingTask<tokio::runtime::scheduler::multi_thread::worker::{impl#0}::launch::{closure_env#0}>, tokio::runtime::blocking::schedule::BlockingSchedule>>, core::task::poll::Poll<()>>
+             at /rustc/58cf8f9c35b355199727627d07ae34a4e2846d67/library/std/src/panicking.rs:576:43
+  87: catch_unwind<core::task::poll::Poll<()>, core::panic::unwind_safe::AssertUnwindSafe<tokio::runtime::task::harness::poll_future::{closure_env#0}<tokio::runtime::blocking::task::BlockingTask<tokio::runtime::scheduler::multi_thread::worker::{impl#0}::launch::{closure_env#0}>, tokio::runtime::blocking::schedule::BlockingSchedule>>>
+             at /rustc/58cf8f9c35b355199727627d07ae34a4e2846d67/library/std/src/panicking.rs:544:19
+  88: catch_unwind<core::panic::unwind_safe::AssertUnwindSafe<tokio::runtime::task::harness::poll_future::{closure_env#0}<tokio::runtime::blocking::task::BlockingTask<tokio::runtime::scheduler::multi_thread::worker::{impl#0}::launch::{closure_env#0}>, tokio::runtime::blocking::schedule::BlockingSchedule>>, core::task::poll::Poll<()>>
+             at /rustc/58cf8f9c35b355199727627d07ae34a4e2846d67/library/std/src/panic.rs:359:14
+  89: poll_future<tokio::runtime::blocking::task::BlockingTask<tokio::runtime::scheduler::multi_thread::worker::{impl#0}::launch::{closure_env#0}>, tokio::runtime::blocking::schedule::BlockingSchedule>
+             at /cargo/registry/src/index.crates.io-1949cf8c6b5b557f/tokio-1.54.1/src/runtime/task/harness.rs:525:18
+  90: poll_inner<tokio::runtime::blocking::task::BlockingTask<tokio::runtime::scheduler::multi_thread::worker::{impl#0}::launch::{closure_env#0}>, tokio::runtime::blocking::schedule::BlockingSchedule>
+             at /cargo/registry/src/index.crates.io-1949cf8c6b5b557f/tokio-1.54.1/src/runtime/task/harness.rs:210:27
+  91: poll<tokio::runtime::blocking::task::BlockingTask<tokio::runtime::scheduler::multi_thread::worker::{impl#0}::launch::{closure_env#0}>, tokio::runtime::blocking::schedule::BlockingSchedule>
+             at /cargo/registry/src/index.crates.io-1949cf8c6b5b557f/tokio-1.54.1/src/runtime/task/harness.rs:155:20
+  92: poll<tokio::runtime::blocking::task::BlockingTask<tokio::runtime::scheduler::multi_thread::worker::{impl#0}::launch::{closure_env#0}>, tokio::runtime::blocking::schedule::BlockingSchedule>
+             at /cargo/registry/src/index.crates.io-1949cf8c6b5b557f/tokio-1.54.1/src/runtime/task/raw.rs:337:13
+  93: poll
+             at /cargo/registry/src/index.crates.io-1949cf8c6b5b557f/tokio-1.54.1/src/runtime/task/raw.rs:267:18
+  94: run<tokio::runtime::blocking::schedule::BlockingSchedule>
+             at /cargo/registry/src/index.crates.io-1949cf8c6b5b557f/tokio-1.54.1/src/runtime/task/mod.rs:560:13
+  95: run
+             at /cargo/registry/src/index.crates.io-1949cf8c6b5b557f/tokio-1.54.1/src/runtime/blocking/pool.rs:220:19
+  96: run_worker
+             at /cargo/registry/src/index.crates.io-1949cf8c6b5b557f/tokio-1.54.1/src/runtime/blocking/pool.rs:660:22
+  97: run_worker
+             at /cargo/registry/src/index.crates.io-1949cf8c6b5b557f/tokio-1.54.1/src/runtime/blocking/pool.rs:571:39
+  98: run
+             at /cargo/registry/src/index.crates.io-1949cf8c6b5b557f/tokio-1.54.1/src/runtime/blocking/pool.rs:764:18
+  99: {closure#0}
+             at /cargo/registry/src/index.crates.io-1949cf8c6b5b557f/tokio-1.54.1/src/runtime/blocking/pool.rs:525:47
+ 100: __rust_begin_short_backtrace<tokio::runtime::blocking::pool::{impl#7}::spawn_thread::{closure_env#0}, ()>
+             at /rustc/58cf8f9c35b355199727627d07ae34a4e2846d67/library/std/src/sys/backtrace.rs:166:18
+ 101: {closure#0}<tokio::runtime::blocking::pool::{impl#7}::spawn_thread::{closure_env#0}, ()>
+             at /rustc/58cf8f9c35b355199727627d07ae34a4e2846d67/library/std/src/thread/lifecycle.rs:70:13
+ 102: call_once<(), std::thread::lifecycle::spawn_unchecked::{closure#1}::{closure_env#0}<tokio::runtime::blocking::pool::{impl#7}::spawn_thread::{closure_env#0}, ()>>
+             at /rustc/58cf8f9c35b355199727627d07ae34a4e2846d67/library/core/src/panic/unwind_safe.rs:275:9
+ 103: do_call<core::panic::unwind_safe::AssertUnwindSafe<std::thread::lifecycle::spawn_unchecked::{closure#1}::{closure_env#0}<tokio::runtime::blocking::pool::{impl#7}::spawn_thread::{closure_env#0}, ()>>, ()>
+             at /rustc/58cf8f9c35b355199727627d07ae34a4e2846d67/library/std/src/panicking.rs:576:43
+ 104: catch_unwind<(), core::panic::unwind_safe::AssertUnwindSafe<std::thread::lifecycle::spawn_unchecked::{closure#1}::{closure_env#0}<tokio::runtime::blocking::pool::{impl#7}::spawn_thread::{closure_env#0}, ()>>>
+             at /rustc/58cf8f9c35b355199727627d07ae34a4e2846d67/library/std/src/panicking.rs:544:19
+ 105: catch_unwind<core::panic::unwind_safe::AssertUnwindSafe<std::thread::lifecycle::spawn_unchecked::{closure#1}::{closure_env#0}<tokio::runtime::blocking::pool::{impl#7}::spawn_thread::{closure_env#0}, ()>>, ()>
+             at /rustc/58cf8f9c35b355199727627d07ae34a4e2846d67/library/std/src/panic.rs:359:14
+ 106: {closure#1}<tokio::runtime::blocking::pool::{impl#7}::spawn_thread::{closure_env#0}, ()>
+             at /rustc/58cf8f9c35b355199727627d07ae34a4e2846d67/library/std/src/thread/lifecycle.rs:68:26
+ 107: call_once<std::thread::lifecycle::spawn_unchecked::{closure_env#1}<tokio::runtime::blocking::pool::{impl#7}::spawn_thread::{closure_env#0}, ()>, ()>
+             at /rustc/58cf8f9c35b355199727627d07ae34a4e2846d67/library/core/src/ops/function.rs:250:5
+ 108: <alloc::boxed::Box<dyn core::ops::function::FnOnce<(), Output = ()> + core::marker::Send> as core::ops::function::FnOnce<()>>::call_once
+             at /rustc/58cf8f9c35b355199727627d07ae34a4e2846d67/library/alloc/src/boxed.rs:2320:9
+ 109: <std::sys::thread::unix::Thread>::new::thread_start
+             at /rustc/58cf8f9c35b355199727627d07ae34a4e2846d67/library/std/src/sys/thread/unix.rs:123:17
+ 110: start_thread
+             at ./nptl/pthread_create.c:447:8
+ 111: clone3
+             at ./misc/../sysdeps/unix/sysv/linux/x86_64/clone3.S:78:0
+
+DIAG backtrace end
+DIAG input-done-start-replay consumer=FinalHashAggregateStream[0] id=21 main_reservation=0x200040e0278 held_before_reset=104
+DIAG replay-init partition=0 spill_files=31 replay_table_reservation=0x7312f11b3210 held=0 max_batch_memory=[131072, 131072, 131072, 131072, 131072, 131072, 131072, 131072, 131072, 131072, 131072, 131072, 131072, 131072, 131072, 131072, 131072, 131072, 131072, 131072, 131072, 131072, 131072, 131072, 131072, 131072, 131072, 131072, 131072, 131072, 67808]
+DIAG replay-merge-reservation partition=0 merge_reservation=0x7312f11b2c30 held=0
+DIAG input-done-start-replay consumer=FinalHashAggregateStream[2] id=29 main_reservation=0x200040e0e78 held_before_reset=104
+DIAG replay-init partition=2 spill_files=31 replay_table_reservation=0x7312f0db1210 held=0 max_batch_memory=[131072, 131072, 131072, 131072, 131072, 131072, 131072, 131072, 131072, 131072, 131072, 131072, 131072, 131072, 131072, 131072, 131072, 131072, 131072, 131072, 131072, 131072, 131072, 131072, 131072, 131072, 131072, 131072, 131072, 131072, 68000]
+DIAG replay-merge-reservation partition=2 merge_reservation=0x7312f0db0c30 held=0
+DIAG input-done-start-replay consumer=FinalHashAggregateStream[7] id=57 main_reservation=0x200040e2c78 held_before_reset=104
+DIAG replay-init partition=7 spill_files=31 replay_table_reservation=0x7312eaff5210 held=0 max_batch_memory=[131072, 131072, 131072, 131072, 131072, 131072, 131072, 131072, 131072, 131072, 131072, 131072, 131072, 131072, 131072, 131072, 131072, 131072, 131072, 131072, 131072, 131072, 131072, 131072, 131072, 131072, 131072, 131072, 131072, 131072, 68016]
+DIAG replay-merge-reservation partition=7 merge_reservation=0x7312eaff4c30 held=0
+DIAG input-done-start-replay consumer=FinalHashAggregateStream[4] id=38 main_reservation=0x200040e1a78 held_before_reset=104
+DIAG replay-init partition=4 spill_files=31 replay_table_reservation=0x7312ea7f1210 held=0 max_batch_memory=[131072, 131072, 131072, 131072, 131072, 131072, 131072, 131072, 131072, 131072, 131072, 131072, 131072, 131072, 131072, 131072, 131072, 131072, 131072, 131072, 131072, 131072, 131072, 131072, 131072, 131072, 131072, 131072, 131072, 131072, 67888]
+DIAG replay-merge-reservation partition=4 merge_reservation=0x7312ea7f0c30 held=0
+DIAG input-done-start-replay consumer=FinalHashAggregateStream[6] id=53 main_reservation=0x200040e2678 held_before_reset=104
+DIAG replay-init partition=6 spill_files=31 replay_table_reservation=0x7312eb5f8210 held=0 max_batch_memory=[131072, 131072, 131072, 131072, 131072, 131072, 131072, 131072, 131072, 131072, 131072, 131072, 131072, 131072, 131072, 131072, 131072, 131072, 131072, 131072, 131072, 131072, 131072, 131072, 131072, 131072, 131072, 131072, 131072, 131072, 67696]
+DIAG replay-merge-reservation partition=6 merge_reservation=0x7312eb5f7c30 held=0
+DIAG replay-init partition=3 spill_files=31 replay_table_reservation=0x7312eb3f7210 held=0 max_batch_memory=[131072, 131072, 131072, 131072, 131072, 131072, 131072, 131072, 131072, 131072, 131072, 131072, 131072, 131072, 131072, 131072, 131072, 131072, 131072, 131072, 131072, 131072, 131072, 131072, 131072, 131072, 131072, 131072, 131072, 131072, 67696]
+DIAG replay-merge-reservation partition=3 merge_reservation=0x7312eb3f6c30 held=0
+DIAG clustered-final-table-init consumer=FinalHashAggregateStream[7] partition=7 reservation=0x7312eaff4c40 bytes=5560 can_spill_here=false
+DIAG reject consumer=FinalHashAggregateStream[7] id=57 reservation=0x7312eaff42b0 held=0 additional=1048576 num_spill=16 unspillable=0 spillable=11224 share=262144
+DIAG clustered-final-table-init consumer=FinalHashAggregateStream[4] partition=4 reservation=0x7312ea7f0c40 bytes=5560 can_spill_here=false
+DIAG clustered-final-table-init consumer=FinalHashAggregateStream[2] partition=2 reservation=0x7312f0db0c40 bytes=5560 can_spill_here=false
+DIAG clustered-final-table-init consumer=FinalHashAggregateStream[6] partition=6 reservation=0x7312eb5f7c40 bytes=5560 can_spill_here=false
+DIAG clustered-final-table-init consumer=FinalHashAggregateStream[3] partition=3 reservation=0x7312eb3f6c40 bytes=5560 can_spill_here=false
+DIAG clustered-final-table-init consumer=FinalHashAggregateStream[0] partition=0 reservation=0x7312f11b2c40 bytes=5560 can_spill_here=false
+DIAG reject consumer=FinalHashAggregateStream[7] id=57 reservation=0x7312eaff42b0 held=0 additional=524288 num_spill=16 unspillable=0 spillable=11224 share=262144
+DIAG input-done-start-replay consumer=FinalHashAggregateStream[1] id=25 main_reservation=0x200040e0878 held_before_reset=104
+DIAG reject consumer=FinalHashAggregateStream[4] id=38 reservation=0x7312ea7f02b0 held=0 additional=1048576 num_spill=16 unspillable=0 spillable=22344 share=262144
+DIAG reject consumer=FinalHashAggregateStream[4] id=38 reservation=0x7312ea7f02b0 held=0 additional=524288 num_spill=16 unspillable=0 spillable=22344 share=262144
+DIAG reject consumer=FinalHashAggregateStream[0] id=21 reservation=0x7312f11b22b0 held=0 additional=1048576 num_spill=16 unspillable=0 spillable=27904 share=262144
+DIAG reject consumer=FinalHashAggregateStream[0] id=21 reservation=0x7312f11b22b0 held=0 additional=524288 num_spill=16 unspillable=0 spillable=290048 share=262144
+DIAG reject consumer=FinalHashAggregateStream[6] id=53 reservation=0x7312eb5f72b0 held=0 additional=1048576 num_spill=16 unspillable=0 spillable=557752 share=262144
+DIAG reject consumer=FinalHashAggregateStream[2] id=29 reservation=0x7312f0db02b0 held=0 additional=1048576 num_spill=16 unspillable=0 spillable=819896 share=262144
+DIAG reject consumer=FinalHashAggregateStream[3] id=33 reservation=0x7312eb3f62b0 held=0 additional=1048576 num_spill=16 unspillable=0 spillable=825456 share=262144
+DIAG reject consumer=FinalHashAggregateStream[6] id=53 reservation=0x7312eb5f72b0 held=0 additional=524288 num_spill=16 unspillable=0 spillable=825456 share=262144
+DIAG reject consumer=FinalHashAggregateStream[2] id=29 reservation=0x7312f0db02b0 held=0 additional=524288 num_spill=16 unspillable=0 spillable=825456 share=262144
+DIAG replay-init partition=1 spill_files=31 replay_table_reservation=0x7312f03ac210 held=0 max_batch_memory=[131072, 131072, 131072, 131072, 131072, 131072, 131072, 131072, 131072, 131072, 131072, 131072, 131072, 131072, 131072, 131072, 131072, 131072, 131072, 131072, 131072, 131072, 131072, 131072, 131072, 131072, 131072, 131072, 131072, 131072, 67840]
+DIAG replay-merge-reservation partition=1 merge_reservation=0x7312f03abc30 held=0
+DIAG reject consumer=FinalHashAggregateStream[3] id=33 reservation=0x7312eb3f62b0 held=0 additional=524288 num_spill=16 unspillable=0 spillable=1081936 share=262144
+DIAG clustered-final-table-init consumer=FinalHashAggregateStream[1] partition=1 reservation=0x7312f03abc40 bytes=5560 can_spill_here=false
+DIAG reject consumer=FinalHashAggregateStream[1] id=25 reservation=0x7312f03ab2b0 held=0 additional=1048576 num_spill=14 unspillable=0 spillable=1349640 share=299593
+DIAG reject consumer=FinalHashAggregateStream[1] id=25 reservation=0x7312f03ab2b0 held=0 additional=524288 num_spill=14 unspillable=0 spillable=1087496 share=299593
+Resources exhausted: Additional allocation failed for FinalHashAggregateStream[5] with top memory consumers (across reservations) as:
+  FinalHashAggregateStream[5]#49(can spill: true) consumed 5.4 KB, peak 5.4 KB,
+  FinalHashAggregateStream[3]#33(can spill: true) consumed 104.0 B, peak 5.4 KB,
+  FinalHashAggregateStream[6]#53(can spill: true) consumed 104.0 B, peak 5.4 KB,
+  FinalHashAggregateStream[0]#21(can spill: true) consumed 104.0 B, peak 5.4 KB,
+  FinalHashAggregateStream[2]#29(can spill: true) consumed 104.0 B, peak 5.4 KB,
+  FinalHashAggregateStream[7]#57(can spill: true) consumed 104.0 B, peak 5.4 KB,
+  FinalHashAggregateStream[1]#25(can spill: true) consumed 104.0 B, peak 5.4 KB,
+  FinalHashAggregateStream[4]#38(can spill: true) consumed 104.0 B, peak 5.4 KB,
+  ExternalSorterMerge[7]#59(can spill: false) consumed 0.0 B, peak 0.0 B,
+  SortPreservingMergeExec[0]#12(can spill: false) consumed 0.0 B, peak 0.0 B,
+  ExternalSorter[4]#40(can spill: true) consumed 0.0 B, peak 0.0 B,
+  RepartitionExec[1]#39(can spill: true) consumed 0.0 B, peak 128.2 KB,
+  DataFusion-Cli#11(can spill: false) consumed 0.0 B, peak 0.0 B,
+  ExternalSorter[3]#34(can spill: true) consumed 0.0 B, peak 0.0 B,
+  ExternalSorter[2]#30(can spill: true) consumed 0.0 B, peak 0.0 B,
+  ExternalSorter[6]#54(can spill: true) consumed 0.0 B, peak 0.0 B,
+  ExternalSorter[0]#22(can spill: true) consumed 0.0 B, peak 0.0 B,
+  ExternalSorter[1]#26(can spill: true) consumed 0.0 B, peak 0.0 B,
+  ExternalSorterMerge[3]#35(can spill: false) consumed 0.0 B, peak 0.0 B,
+  ExternalSorterMerge[5]#51(can spill: false) consumed 0.0 B, peak 0.0 B,
+  ExternalSorter[7]#58(can spill: true) consumed 0.0 B, peak 0.0 B,
+  ExternalSorterMerge[0]#23(can spill: false) consumed 0.0 B, peak 0.0 B,
+  ExternalSorterMerge[2]#31(can spill: false) consumed 0.0 B, peak 0.0 B,
+  ExternalSorterMerge[6]#55(can spill: false) consumed 0.0 B, peak 0.0 B,
+  ExternalSorterMerge[1]#27(can spill: false) consumed 0.0 B, peak 0.0 B,
+  ExternalSorterMerge[4]#41(can spill: false) consumed 0.0 B, peak 0.0 B,
+  ExternalSorter[5]#50(can spill: true) consumed 0.0 B, peak 0.0 B.
+Error: Failed to allocate additional 256.0 KB for FinalHashAggregateStream[5] with 0.0 B already allocated for this reservation - 240.9 KB remain available for the total memory pool: fair(pool_size: 4.0 MB)

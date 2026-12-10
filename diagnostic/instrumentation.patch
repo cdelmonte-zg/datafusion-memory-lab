@@ -1,0 +1,103 @@
+Temporary diagnostic instrumentation for Apache DataFusion 56.0.0
+(commit 7e7ae72a820e2bf87da1205b96639fba334ed2f7). It adds 26 lines that print to stderr and
+changes no behaviour. It is not meant to be merged anywhere.
+
+The files it modifies are part of Apache DataFusion, Copyright 2019-2026 The Apache Software
+Foundation, licensed under the Apache License, Version 2.0. The added lines are licensed
+under the same licence. See ../LICENSE and ../NOTICE.
+
+Apply with:  git apply instrumentation.patch   (text before the first "diff --git" is ignored)
+The diff below is byte for byte instrumentation.original.patch.
+
+diff --git a/datafusion/execution/src/memory_pool/pool.rs b/datafusion/execution/src/memory_pool/pool.rs
+index e852cfa36..52f0189e2 100644
+--- a/datafusion/execution/src/memory_pool/pool.rs
++++ b/datafusion/execution/src/memory_pool/pool.rs
+@@ -234,6 +234,17 @@ impl MemoryPool for FairSpillPool {
+                     .unwrap_or(spill_available);
+ 
+                 if reservation.size() + additional > available {
++                    // DIAG (temporary, 2026-12-03): record refused requests of the final hash aggregate.
++                    if reservation.consumer().name().starts_with("FinalHashAggregateStream") {
++                        eprintln!(
++                            "DIAG reject consumer={} id={} reservation={:p} held={} additional={} num_spill={} unspillable={} spillable={} share={}",
++                            reservation.consumer().name(), reservation.consumer().id(), reservation,
++                            reservation.size(), additional, state.num_spill, state.unspillable, state.spillable, available
++                        );
++                        if additional == 262144 {
++                            eprintln!("DIAG backtrace id={} reservation={:p}\n{}\nDIAG backtrace end", reservation.consumer().id(), reservation, std::backtrace::Backtrace::force_capture());
++                        }
++                    }
+                     return Err(insufficient_capacity_err(
+                         reservation,
+                         additional,
+diff --git a/datafusion/physical-plan/src/aggregates/clustered_final_stream.rs b/datafusion/physical-plan/src/aggregates/clustered_final_stream.rs
+index 6eeb37a47..fdf47a004 100644
+--- a/datafusion/physical-plan/src/aggregates/clustered_final_stream.rs
++++ b/datafusion/physical-plan/src/aggregates/clustered_final_stream.rs
+@@ -185,6 +185,8 @@ impl ClusteredFinalAggregateStream {
+         )?;
+ 
+         // Reserve memory for the initial hash table. that we hold for the lifetime of the stream.
++        // DIAG (temporary, 2026-12-03)
++        eprintln!("DIAG clustered-final-table-init consumer={} partition={} reservation={:p} bytes={} can_spill_here={}", reservation.consumer().name(), partition, &reservation, table.memory_size(), spill_context.is_some());
+         reservation.try_grow(table.memory_size())?;
+ 
+         Ok(Self {
+diff --git a/datafusion/physical-plan/src/aggregates/hash_stream.rs b/datafusion/physical-plan/src/aggregates/hash_stream.rs
+index ca85ccb59..d8b8bf414 100644
+--- a/datafusion/physical-plan/src/aggregates/hash_stream.rs
++++ b/datafusion/physical-plan/src/aggregates/hash_stream.rs
+@@ -718,6 +718,8 @@ impl FinalHashAggregateStream {
+                         "Final hash aggregate ran out of memory with no aggregated groups"
+                     );
+ 
++                    // DIAG (temporary, 2026-12-03)
++                    eprintln!("DIAG input-refusal-spill consumer_id={} reservation={:p} held={} groups={}", self.reservation.consumer().id(), &self.reservation, self.reservation.size(), hash_table.building_group_count());
+                     // Sorts and spills one complete in-memory state run
+ 
+                     // Go to the next state to perform spilling the aggregated
+@@ -796,6 +798,8 @@ impl FinalHashAggregateStream {
+     ) -> Result<SendableRecordBatchStream> {
+         let metrics = ClusteredAggregateTableMetrics::from_hash_table(&hash_table);
+         drop(hash_table);
++        // DIAG (temporary, 2026-12-03)
++        eprintln!("DIAG input-done-start-replay consumer={} id={} main_reservation={:p} held_before_reset={}", self.reservation.consumer().name(), self.reservation.consumer().id(), &self.reservation, self.reservation.size());
+         self.reservation.try_resize(0)?;
+         spill_context.into_replay_stream(
+             &self.baseline_metrics,
+diff --git a/datafusion/physical-plan/src/aggregates/spill.rs b/datafusion/physical-plan/src/aggregates/spill.rs
+index c08a76adc..b25bafc8e 100644
+--- a/datafusion/physical-plan/src/aggregates/spill.rs
++++ b/datafusion/physical-plan/src/aggregates/spill.rs
+@@ -297,10 +297,17 @@ impl AggregateSpill {
+         } = self;
+ 
+         let spill_schema = Arc::clone(spill_manager.schema());
++        // DIAG (temporary, 2026-12-03)
++        eprintln!(
++            "DIAG replay-init partition={} spill_files={} replay_table_reservation={:p} held={} max_batch_memory={:?}",
++            partition, spills.len(), &reservation, reservation.size(),
++            spills.iter().map(|s| s.max_record_batch_memory).collect::<Vec<_>>()
++        );
+         // The merge and replay table are two components of the same aggregate
+         // operator. Keep them under one consumer registration so a fair memory
+         // pool does not divide this operator's quota between its own phases.
+         let merge_reservation = reservation.new_empty();
++        eprintln!("DIAG replay-merge-reservation partition={} merge_reservation={:p} held={}", partition, &merge_reservation, merge_reservation.size());
+         let merged = StreamingMergeBuilder::new()
+             .with_schema(spill_schema)
+             .with_spill_manager(spill_manager)
+diff --git a/datafusion/physical-plan/src/sorts/multi_level_merge.rs b/datafusion/physical-plan/src/sorts/multi_level_merge.rs
+index ebdecb90f..3b25bbbac 100644
+--- a/datafusion/physical-plan/src/sorts/multi_level_merge.rs
++++ b/datafusion/physical-plan/src/sorts/multi_level_merge.rs
+@@ -655,6 +655,8 @@ impl MultiLevelMergeBuilder {
+                             // We couldn't even reserve a single stream - one record batch
+                             // is larger than the whole merge budget. That's the lone-batch
+                             // case, not the 2-stream merge skew we rescue here - surface it.
++                            // DIAG (temporary, 2026-12-03)
++                            eprintln!("DIAG merge-admission-gives-up reservation={:p} per_spill={} total_needed={} buffer_len={} check_headroom={} allow_minimum_without_headroom={} first_file_max_batch_memory={} files={}", reservation, per_spill, total_needed, buffer_len, check_headroom, allow_minimum_without_headroom, spill.max_record_batch_memory, self.sorted_spill_files.len());
+                             return Err(err);
+                         }
+ 
