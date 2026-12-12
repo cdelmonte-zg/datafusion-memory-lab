@@ -15,7 +15,8 @@ spills() {   # $1 limit, $2 policy, $3 partitions
     | sed -E 's/^\| *\| *//; s/^ *//; s/AggregateExec: mode=([A-Za-z]+).*spill_count=([0-9]+), spilled_bytes=([^,]+),.*/\1 aggregate: spill_count=\2, spilled_bytes=\3/'
 }
 run() {   # $1 limit, $2 policy, $3 partitions
-  type_cmd "datafusion-cli -m $1 --mem-pool-type $2 -f make_data.sql group-by.sql   # target_partitions = $3; spill metrics only"; sleep 0.4
+  type_cmd "# $3 partitions (set in make_data.sql); output trimmed to the spill metrics"; sleep 0.4
+  type_cmd "datafusion-cli -m $1 --mem-pool-type $2 -f make_data.sql group-by.sql"; sleep 0.4
   spills "$1" "$2" "$3"; sleep 3
 }
 clear
